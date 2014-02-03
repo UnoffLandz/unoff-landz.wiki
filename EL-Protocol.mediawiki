@@ -1,4 +1,4 @@
-{| class="wikitable" style="text-align: center; color: blue;"
+{| class="wikitable" style="text-align: center; color: green;"
 
 !colspan="4"|Client To Server Messages
 
