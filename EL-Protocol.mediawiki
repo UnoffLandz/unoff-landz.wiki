@@ -1,16 +1,20 @@
 {| class="wikitable"
 |+Client/Server traffic
+
 |-
 ! scope="col"| Protocol
 ! scope="col"| Data
+! scope="col"| Explanation
 ! scope="col"| Notes
 |-
+
 |-
 |SIT_DOWN(7)
 |[bool]
 |0=stand up, 1=sit down
 |on receipt, is then necessary to send a message back to client telling the actor to sit stand
 |-
+
 |Bread
 |Pie
 |-
