@@ -1,7 +1,5 @@
-
 {| class="wikitable"
-|+Food complements
-
+!colspan="4"|Shopping List
 
 
 |-
