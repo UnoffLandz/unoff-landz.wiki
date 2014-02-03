@@ -2,3 +2,16 @@
 |-test|
 |-test|
 |}
+
+{| class="wikitable"
+|+Food complements
+|-
+|Orange
+|Apple
+|-
+|Bread
+|Pie
+|-
+|Butter
+|Ice cream 
+|}
