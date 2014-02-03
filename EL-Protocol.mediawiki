@@ -1,6 +1,11 @@
 {| class="wikitable"
 |+Client/Server traffic
 |-
+! scope="col"| Item
+! scope="col"| Quantity
+! scope="col"| Price
+|-
+|-
 |SIT_DOWN(7)
 |[bool]
 |0=stand up, 1=sit down
