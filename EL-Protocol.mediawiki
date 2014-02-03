@@ -22,3 +22,17 @@
 |Butter
 |Ice cream 
 |}
+
+{| class="wikitable" style="text-align: center; color: green;"
+|Orange
+|Apple
+|12,333.00
+|-
+|Bread
+|Pie
+|500.00
+|-
+|Butter
+|Ice cream
+|1.00
+|}
