@@ -1,8 +1,9 @@
 {| class="wikitable"
 |+Food complements
 |-
-|Orange
-|Apple
+|SIT_DOWN(7)
+|[bool]
+|0=stand up, 1=sit down
 |-
 |Bread
 |Pie
