@@ -1,9 +1,9 @@
 {| class="wikitable"
 |+Client/Server traffic
 |-
-! scope="col"| Item
-! scope="col"| Quantity
-! scope="col"| Price
+! scope="col"| Protocol
+! scope="col"| Data
+! scope="col"| Notes
 |-
 |-
 |SIT_DOWN(7)
