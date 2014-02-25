@@ -17,8 +17,8 @@
 |0=stand up, 1=sit down
 |on receipt, is then necessary to send a message back to client telling the actor to sit stand
 |-
-|rowspan="2"|51
-|rowspan="2"|ADD_NEW_ENHANCED_ACTOR
+|rowspan="3"|51
+|rowspan="3"|ADD_NEW_ENHANCED_ACTOR
 |[lsb]
 |[msb]
 |uint16 indicating the actor id used in YOU_ARE(3) packet 
