@@ -14,13 +14,13 @@
 |7
 |SIT_DOWN
 |[bool]
-|0=stand up, 1=sit down
+|uint8 - 0=stand up, 1=sit down
 |on receipt, is then necessary to send a message back to client telling the actor to sit stand
 |-
 |rowspan="3"|51
 |rowspan="3"|ADD_NEW_ENHANCED_ACTOR
 |[lsb]
-|rowspan="2"|uint16 indicating the actor id used in YOU_ARE(3) packet
+|rowspan="2"|uint16 - the actor id used in YOU_ARE(3) packet
 |-
 |[msb]
 | 
