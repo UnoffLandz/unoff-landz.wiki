@@ -18,8 +18,8 @@
 |on receipt, is then necessary to send a message back to client telling the actor to sit stand
 |-
 |rowspan="2"|51
-|ADD_NEW_ENHANCED_ACTOR
-|
+|rowspan="2"|ADD_NEW_ENHANCED_ACTOR
+|[ID]
 |-
 |Butter
 |Ice cream 
