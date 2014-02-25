@@ -18,8 +18,10 @@
 |on receipt, is then necessary to send a message back to client telling the actor to sit stand
 |-
 
-|Bread
-|Pie
+|51
+|ADD_NEW_ENHANCED_ACTOR
+|[int16]
+|16bit integer indicating the char id
 |-
 |Butter
 |Ice cream 
