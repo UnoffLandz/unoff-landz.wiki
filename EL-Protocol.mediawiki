@@ -21,7 +21,8 @@
 |51
 |ADD_NEW_ENHANCED_ACTOR
 |[lsb][msb]
-|-test
+||-
+test
 |16bit integer indicating the char id sent in packet YOU_ARE (3)
 |
 |-
