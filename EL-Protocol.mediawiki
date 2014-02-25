@@ -21,6 +21,7 @@
 |rowspan="3"|ADD_NEW_ENHANCED_ACTOR
 |[lsb]
 |[msb]
+|-
 |uint16 indicating the actor id used in YOU_ARE(3) packet 
 |
 |-
