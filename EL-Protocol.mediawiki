@@ -20,8 +20,8 @@
 
 |51
 |ADD_NEW_ENHANCED_ACTOR
-|[lsb][msb]|-
-|16bit integer indicating the char id sent in packet YOU_ARE (3)
+|[lsb][msb]|-test 1
+|16bit integer indicating the char id sent in packet YOU_ARE (3)|-test2
 |
 |-
 |Butter
