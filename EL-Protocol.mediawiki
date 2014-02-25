@@ -19,7 +19,8 @@
 |-
 |rowspan="2"|51
 |rowspan="2"|ADD_NEW_ENHANCED_ACTOR
-|[ID]
+|[lsb][msb]
+|16bit integer indicating the actor id
 |-
 |Butter
 |Ice cream 
