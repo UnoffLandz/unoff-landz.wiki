@@ -20,7 +20,8 @@
 |rowspan="2"|51
 |rowspan="2"|ADD_NEW_ENHANCED_ACTOR
 |[lsb][msb]
-|16bit integer indicating the actor id
+|16bit integer indicating the actor id used in YOU_ARE(3) packet 
+|
 |-
 |Butter
 |Ice cream 
