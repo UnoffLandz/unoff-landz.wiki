@@ -20,9 +20,11 @@
 
 |51
 |ADD_NEW_ENHANCED_ACTOR
+|-
 |[lsb][msb]
-|16bit integer indicating the char id
-|see packet YOU_ARE (3)
+|16bit integer indicating the char id sent in packet YOU_ARE (3)
+|
+|-
 |-
 |Butter
 |Ice cream 
