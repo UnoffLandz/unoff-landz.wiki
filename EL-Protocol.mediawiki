@@ -28,9 +28,7 @@
 |-
 
 |[x]
+|-
+|[y]
 |rowspan="2"|uint16 indicating the x/y map coordinates at which the actor is to be placed
 |rowspan="2"|
-| -
-|[y]
-|-
-|}
