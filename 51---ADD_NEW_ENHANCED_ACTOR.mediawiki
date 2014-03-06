@@ -5,7 +5,7 @@
 |-
 ! scope="col"| Byte
 ! scope="col"| Protocol
-! scope="col"| Data
+! scope="col"| Byte
 ! scope="col"| Explanation
 ! scope="col"| Notes
 |-
