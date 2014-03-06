@@ -1,6 +1,6 @@
 {| class="wikitable" 
 
-!colspan="5"|Client To Server Message
+!colspan="5"|Server To Client Message
 
 |-
 ! scope="col"| Byte
