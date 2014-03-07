@@ -10,7 +10,7 @@
 |-
 
 |1
-|Uchar
+|UInt8
 |Packet type
 |-
 
