@@ -3,12 +3,12 @@
 !colspan="5"|Server To Client Message
 
 |-
-! scope="col"| Byte 
-! scope="col"| Protocol
+! scope="col"| Position
 ! scope="col"| Byte
 ! scope="col"| Explanation
 ! scope="col"| Notes
 |-
+|1
 |[lsb]
 |rowspan="2"|uint16 - the actor id used in YOU_ARE(3) packet
 |rowspan="2"|
