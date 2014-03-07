@@ -10,16 +10,17 @@
 |-
 |1
 |[lsb]
-|rowspan="2"|uint16 -
+|rowspan="2"|Uint16
 |rowspan="2"|the actor id used in YOU_ARE(3) packet
 |-
 |2
 |[msb]
 |-
 
+|3
 |[x]
-|rowspan="2"|uint16 indicating the x/y map coordinates at which the actor is to be placed
-|rowspan="2"|
+|rowspan="2"|Uint16 
+|rowspan="2"|indicating the x/y map coordinates at which the actor is to be placed
 |-
 |[y]
 |-
