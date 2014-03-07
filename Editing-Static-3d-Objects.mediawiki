@@ -1,1 +1,4 @@
 test
+... text text text
+[[File:example.jpg|border|caption]]
+text text text ...
