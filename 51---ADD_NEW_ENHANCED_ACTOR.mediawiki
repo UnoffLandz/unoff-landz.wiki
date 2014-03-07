@@ -36,13 +36,12 @@
 |-
 
 |6
-|[x]
+|[lsb]
 |rowspan="2"|Uint16 
-|rowspan="2"|indicating the x/y map coordinates at which the actor is to be placed
+|rowspan="2"|indicating the x map coordinates at which the actor is to be placed
 |-
 |7
-|[y]
-|Uint8
+|[msb]
 |-
 
 
