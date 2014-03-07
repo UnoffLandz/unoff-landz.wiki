@@ -10,8 +10,8 @@
 |-
 |1
 |[lsb]
-|rowspan="2"|
-|rowspan="2"|uint16 - the actor id used in YOU_ARE(3) packet
+|rowspan="2"|uint16 -
+|rowspan="2"|the actor id used in YOU_ARE(3) packet
 |-
 |2
 |[msb]
