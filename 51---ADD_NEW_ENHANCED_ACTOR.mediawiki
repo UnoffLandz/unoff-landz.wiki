@@ -7,6 +7,7 @@
 ! scope="col"| Byte
 ! scope="col"| Value
 ! scope="col"| Notes
+|-
 
 |1
 |Protocol
