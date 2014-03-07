@@ -9,8 +9,9 @@
 ! scope="col"| Notes
 
 |1
-|51
+|Protocol
 |Packet type
+|-
 
 |2
 |[lsb]
