@@ -10,17 +10,15 @@
 |-
 
 |1
-|19
+|51
 |UInt8
 |Protocol
 |-
 
 |2
-|[Uint8]
-|Number of slots
-|
-|-
-
+|[lsb]
+|rowspan="2"|Uint16
+|rowspan="2"|data length +1
 |-
 |3
 |[msb]
