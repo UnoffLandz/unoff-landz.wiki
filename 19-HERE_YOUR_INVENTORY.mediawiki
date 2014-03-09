@@ -10,19 +10,26 @@
 |-
 
 |1
-|51
+|19
 |UInt8
 |Protocol
 |-
 
 |2
+|[int]
+|UInt8
+|Number of inventory slots
+|-
+
+|3
 |[lsb]
 |rowspan="2"|Uint16
 |rowspan="2"|data length +1
 |-
-|3
+|4
 |[msb]
 |-
+
 
 |4
 |[lsb]
