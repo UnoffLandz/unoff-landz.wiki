@@ -19,6 +19,7 @@
 |[Uint8]
 |Number of slots
 |
+|-
 
 rowspan="2"|Uint16
 |rowspan="2"|data length +1
