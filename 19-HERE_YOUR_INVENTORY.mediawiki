@@ -43,27 +43,6 @@
 |[lsb]
 |-
 |8
-|[msb
-|-
-
-
-
-
-|6
-|[lsb]
-|rowspan="2"|Uint16 
-|rowspan="2"|indicating the X map coordinates at which the actor is to be placed
-|-
-|7
-|[msb]
-|-
-
-|8
-|[lsb]
-|rowspan="2"|Uint16 
-|rowspan="2"|indicating the Y map coordinates at which the actor is to be placed
-|-
-|7
 |[msb]
 |-
 
