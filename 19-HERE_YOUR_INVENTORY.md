@@ -1,6 +1,6 @@
 {| class="wikitable" 
 
-!colspan="5"|Server To Client Message
+!colspan="4"|Server To Client Message
 
 |-
 ! scope="col"| Position
