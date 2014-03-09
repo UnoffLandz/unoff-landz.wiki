@@ -21,8 +21,6 @@
 |
 |-
 
-rowspan="2"|Uint16
-|rowspan="2"|data length +1
 |-
 |3
 |[msb]
