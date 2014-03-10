@@ -1,4 +1,4 @@
-{| class="wikitable"|bgcolor="gray"
+{| class="wikitable"|bgcolor="white"
 
 !colspan="5"|Sends the inventory to the client
 
