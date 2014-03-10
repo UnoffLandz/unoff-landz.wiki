@@ -15,7 +15,7 @@
 |Protocol
 |-
 
-|
+|2
 |[lsb]
 |rowspan="2"|Uint16
 |rowspan="2"|data length+1
