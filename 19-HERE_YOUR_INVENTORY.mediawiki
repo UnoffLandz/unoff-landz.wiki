@@ -57,5 +57,6 @@
 |UInt8
 |flags
 |-
+!colspan="5"|repeat bytes 3-10 for each slot entry
 
 |}
