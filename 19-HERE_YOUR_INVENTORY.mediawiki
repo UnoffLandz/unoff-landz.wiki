@@ -1,6 +1,8 @@
 {| class="wikitable" 
 
 !colspan="5"|Server To Client Message
+|-
+|Sends the inventory to the client
 
 |-
 ! scope="col"| Position
