@@ -34,7 +34,7 @@
 |5
 |[lsb]
 |rowspan="4"|Uint16
-|rowspan="4"|the actor id used in YOU_ARE(3) packet
+|rowspan="4"|item amount
 |-
 |6
 |[msb]
@@ -44,6 +44,18 @@
 |-
 |8
 |[msb]
+|-
+
+|9
+|[int]
+|UInt8
+|slot position
+|-
+
+|10
+|[int]
+|UInt8
+|flags
 |-
 
 |}
