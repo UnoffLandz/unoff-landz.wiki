@@ -16,9 +16,9 @@
 |-
 
 |2
-|0-36
+|1-36
 |UInt8
-|number of inventory slots
+|number of inventory slots described in packet
 |-
 
 |3
