@@ -1,7 +1,7 @@
 {| class="wikitable"
 
 !colspan="5"|Sends the inventory to the client
-
+! style="background: #efefef;" 
 |-
 ! scope="col"| Position
 ! scope="col"| Byte
