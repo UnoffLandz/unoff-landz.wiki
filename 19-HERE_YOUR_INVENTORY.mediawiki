@@ -32,18 +32,18 @@
 
 
 |5
-|[lsb]
-|rowspan="4"|Uint16
+|[lsb1]
+|rowspan="4"|Uint32
 |rowspan="4"|item amount (must be greater than 0 for the image to show in the inventory matrix) 
 |-
 |6
-|[msb]
+|[msb1]
 |-
 |7
-|[lsb]
+|[lsb2]
 |-
 |8
-|[msb]
+|[msb2]
 |-
 
 |9
