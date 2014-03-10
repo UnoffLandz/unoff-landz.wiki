@@ -1,6 +1,6 @@
 {| class="wikitable" 
 
-!colspan="5"|Server To Client Message
+!rowspan="2"!colspan="5"|Server To Client Message
 | xxxx
 
 |-
