@@ -1,7 +1,5 @@
 {| class="wikitable" 
 
-!colspan="5"|Server To Client Message
-|-
 !colspan="5"|Sends the inventory to the client
 
 |-
