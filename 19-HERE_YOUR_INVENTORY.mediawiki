@@ -16,9 +16,9 @@
 |-
 
 |2
-|[int]
+|[max 36]
 |UInt8
-|number of inventory slots (maximum 36)
+|number of inventory slots
 |-
 
 |3
