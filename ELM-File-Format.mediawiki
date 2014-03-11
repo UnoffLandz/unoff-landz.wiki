@@ -82,7 +82,7 @@
 
 |1
 |Uint8
-|01 indicates a dungeon (no daylight / room , no clouds reflection on water), 00 external card ( subject to the light of day and night , clouds reflection on water )
+|1=dungeon (no night/day/clouds/reflection on water), 2=external (subject to day/night/clouds/reflection on water)
 |-
 
 |3
