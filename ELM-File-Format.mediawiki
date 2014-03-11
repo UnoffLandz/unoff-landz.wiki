@@ -7,9 +7,211 @@
 |-
 !colspan="3"|The first 124 bytes are the file header
 |-
+
 |4 
 |'emlf'
-| file identification code 
-
+| 4x Uint8 file identification code 
 |-
+
+
 |}
+ int tile_map_x_len : a signed integer containing the number of boxes on the X axis
+
+    int tile_map_y_len : a signed integer containing the number of boxes on the Y axis
+
+    int tile_map_offset : a signed integer containing the offset of the beginning of the array of boxes
+int tile_map_x_len : a signed integer containing the number of boxes on the X axis
+
+    int tile_map_y_len : a signed integer containing the number of boxes on the Y axis
+
+    int tile_map_offset : a signed integer containing the offset of the beginning of the array of boxes
+
+    height_map_offset int : a signed integer containing the offset of the beginning of the array of step heights
+
+    obj_3d_struct_len int : a signed integer containing the length of the structure containing a 3D object in byte
+
+    int obj_3d_no : a signed integer containing the number of 3d map objects
+
+    int obj_3d_offset : a signed integer containing the offset of the beginning of the array of 3D objects
+
+    obj_2d_struct_len int : a signed integer containing the length of the structure containing a 2D object in byte
+
+    int obj_2d_no : a signed integer containing the number of 2d map objects
+
+    int obj_2d_offset : a signed integer containing the offset of the beginning of the array of 2D objects
+
+    lights_struct_len int : a signed integer containing the length of the structure containing a light byte
+
+    int lights_no : a signed integer containing the number of 2d map objects
+
+    int lights_offset : a signed integer containing the offset of the beginning of the array of 2D objects
+
+    dungeon char: 01 indicates a dungeon (no daylight / room , no clouds reflection on water) , 00 external card ( subject to the light of day and night , clouds reflection on water )
+
+    char RES_2 ,
+
+    char res_3 ,
+
+    res_4 chariot unused , we think it is reserved to preserve the alignment to 4 bytes ( int)
+
+    ambient_r float ,
+
+    ambient_g float ,
+
+    ambient_b float: definitely the color of the ambient light in the map
+
+    int particles_struct_len : a signed integer containing the length of the structure containing a particle effect in byte
+
+    int particles_no : a signed integer that contains the number of the effect of particle board
+
+    int particles_offset : a signed integer containing the offset of the beginning of the array of particle effect
+
+    int reserved_8 ,
+
+    int reserved_9 ,
+
+    int reserved_10 ,
+
+    int reserved_11 ,
+
+    int reserved_12 ,
+
+    int reserved_13 ,
+
+    int reserved_14 ,
+
+    int reserved_15 ,
+
+    int reserved_16 ,
+
+    reserved_17 int : 10 whole reserved for the future is 40 bytes
+A table of cases ==
+
+    size char \ [x * y \]
+
+each box is an unsigned byte whose value is the index in the table of soil textures
+
+the number also indicates the texture file to take ( tileX.bmp )
+A table of step heights
+
+The tiles are six squares wide and it is for this reason that the height map ( height_map noted in the source ) is x * y * 6 * 6 and the map tiles is x * y . This must match the height but the value is a char ( so certainly multiplied by a float in the game I think the char value is important because it allows to have a pathfinder faster than if we worked on floats .
+
+    size char \ [x * y * 6 * 6 \]
+
+    height is between -2 and +4 m not 0.2m
+
+    height of 2.2m means non - walkable
+
+    there are 6.2 * 0.2 positions or 31 different states
+
+    value char 0x00 means not walkable , 0x01 lowest height and 0x1f or 31 Highest
+
+    0x0B standard value (ie 11)
+
+3d objects
+
+Current size : 144 bytes
+
+    char file_name \ [ 80 \ ]: The file name of the root from the client directory separator "/ " necessarily ends with " E3D . "
+
+    x_pos float ,
+
+    y_pos float ,
+
+    z_pos float: position on the map all 3 axes
+
+    x_rot float ,
+
+    y_rot float ,
+
+    z_rot float : rotation on the map all 3 axes
+
+    char self_lit 01 object brighter. It is convenient to visualize the light intensity but not active in day mode. Only at dawn, the nuite and evening.
+
+    blended char : 01 puts the highlighted item with decorations. It is quite useful for crystal element . associated with the color below.
+
+    reserved2 char \ [2 \] : somehow to preserve the alignment has 4 bytes I guess there is 2 bytes after "empty"
+
+    float r , g, b: color Blended mode or lift
+
+    reserved char \ [ 24 \] : reserved for future use
+
+Note: if the object has been deleted then the value of the blended variable = 20. In order to preserve the order of objects whose position in the table is used as an identifier especially in DEF files on the server .
+2d objects
+
+Current size : 128 bytes
+
+    file_name char \ [ 80 \ ]: The file name of the root from the client directory separator "/ " necessarily ends with " .2 d0 "
+
+    x_pos float ,
+
+    y_pos float ,
+
+    z_pos float: position on the map all 3 axes
+
+    x_rot float ,
+
+    y_rot float ,
+
+    z_rot float : rotation on the map all 3 axes
+
+    reserved char \ [ 24 \] : reserved for future use
+
+lights
+
+current size of 40 bytes
+
+    pos_x float ,
+
+    pos_y float ,
+
+    pos_z float: position on the map all 3 axes
+
+    float r ,
+
+    float g,
+
+    float b: light color
+
+    reserved char \ [ 15 \] : reserved for future use , in fact 16 for 4-byte alignment ( or the size of 40)
+
+particles
+
+Current size : 106 bytes
+
+Note: Each type of "particle" is stored in a separate file on the card. The map editor to create and edit these files .
+
+    file_name char \ [ 80 \ ]: The file name of the root from the client directory separator " /", eventually forcing by " hand . "
+
+    x_pos float ,
+
+    y_pos float ,
+
+    z_pos float: position on the map all 3 axes
+
+    reserved char \ [ 10 \] : reserved for future use , in fact 12 for 4-byte alignment ( or size of 104)
+
+various information
+
+Strong empirically , a box ( 1/6 1/ 6 tile is 0.5m ) would be + / - 0.5 to float on the x-axis , y or z , which would be quite logical given the way that the designer had to do to the economy resource cpu & ram .
+
+it remains to create maps without a way to verify the publisher .
+
+position 0 in floating Z axis is the altitude is 0 byte value 11 and so every movement of + / - 1char corresponds to + / - 0.2 on the Z axis
+
+distance:
+
+    0.5 m corresponds to a box ( 1/6 tile )
+
+    0.5 corresponds to a floating box so 1 is a floating 1m visual
+
+angles are in degrees in the clockwise and anti oriented direction ( or counterclockwise )
+
+attention c char is multibyte here are rather bytes ( necessarily char 1 byte )
+
+All numbers are little endian (the standard format for computers intel & amd )
+Download in other formats:
+
+
+
+
