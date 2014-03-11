@@ -7,7 +7,9 @@
 |-
 !colspan="3"|The first 124 bytes are the file header
 |-
-|4 |'emlf'| file identification code 
+|4 
+|'emlf'
+| file identification code 
 
 |-
 |}
