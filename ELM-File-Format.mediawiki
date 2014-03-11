@@ -9,82 +9,124 @@
 |-
 
 |4 
-|'emlf'
-| 4x Uint8 file identification code 
+|4x Uint8
+| The file identification code (should be 'elmf')
+|-
+|4
+|Sint32
+|The map x axis measured in steps
+|-
+|4
+|Sint32
+|The map y axis measured in steps
+|-
+|4
+|Sint32
+|The header length offset* (should be 124 bytes)
 |-
 
+|4
+|Sint32
+|The tile map offset*
+|-
 
+|4
+|Sint32
+|The height map offset* 
+|-
+
+|
+|Sint32
+|the length of a structure in the 3d object list (should be 144 bytes)
+|-
+
+|4
+|Sint32
+|the number of structures in the 3d object list
+|-
+
+|4
+|Sint32
+|The 3d object list offset*
+|-
+
+|4
+|Sint32
+|The length of a structure in the 2d object list
+
+|4
+|Sint32
+|the number of structures in the 2d object list
+|-
+
+|4
+|Sint32
+|The 2d object list offset*
+|-
+
+|4
+|Sint32
+|The length of an light data entry in the lights list
+|-
+
+|Sint32
+|the number of light data entries in the lights list
+|-
+
+|4
+|Sint32
+|The lights list offset*
+|-
+
+|1
+|Uint8
+|01 indicates a dungeon (no daylight / room , no clouds reflection on water), 00 external card ( subject to the light of day and night , clouds reflection on water )
+|-
+
+|3
+|3xUnit8
+|reserved
+|-
+
+|4
+|32float
+|level of red ambient light
+|-
+
+|4
+|32float
+|level of green ambient light
+|-
+
+|4
+|32float
+|level of blue ambient light
+|-
+
+|4
+|Sint
+|length of the structure in the particle list
+|-
+
+|4
+|Sint
+|number of the particle effect
+|-
+
+|4
+|Sint
+|the particle effect offset*
+
+|40
+|10xSint
+|reserved
+|-
+!colspan="3"|* offset measured as the number of bytes from the beginning of the file
 |}
- int tile_map_x_len : a signed integer containing the number of boxes on the X axis
 
-    int tile_map_y_len : a signed integer containing the number of boxes on the Y axis
 
-    int tile_map_offset : a signed integer containing the offset of the beginning of the array of boxes
-int tile_map_x_len : a signed integer containing the number of boxes on the X axis
 
-    int tile_map_y_len : a signed integer containing the number of boxes on the Y axis
 
-    int tile_map_offset : a signed integer containing the offset of the beginning of the array of boxes
-
-    height_map_offset int : a signed integer containing the offset of the beginning of the array of step heights
-
-    obj_3d_struct_len int : a signed integer containing the length of the structure containing a 3D object in byte
-
-    int obj_3d_no : a signed integer containing the number of 3d map objects
-
-    int obj_3d_offset : a signed integer containing the offset of the beginning of the array of 3D objects
-
-    obj_2d_struct_len int : a signed integer containing the length of the structure containing a 2D object in byte
-
-    int obj_2d_no : a signed integer containing the number of 2d map objects
-
-    int obj_2d_offset : a signed integer containing the offset of the beginning of the array of 2D objects
-
-    lights_struct_len int : a signed integer containing the length of the structure containing a light byte
-
-    int lights_no : a signed integer containing the number of 2d map objects
-
-    int lights_offset : a signed integer containing the offset of the beginning of the array of 2D objects
-
-    dungeon char: 01 indicates a dungeon (no daylight / room , no clouds reflection on water) , 00 external card ( subject to the light of day and night , clouds reflection on water )
-
-    char RES_2 ,
-
-    char res_3 ,
-
-    res_4 chariot unused , we think it is reserved to preserve the alignment to 4 bytes ( int)
-
-    ambient_r float ,
-
-    ambient_g float ,
-
-    ambient_b float: definitely the color of the ambient light in the map
-
-    int particles_struct_len : a signed integer containing the length of the structure containing a particle effect in byte
-
-    int particles_no : a signed integer that contains the number of the effect of particle board
-
-    int particles_offset : a signed integer containing the offset of the beginning of the array of particle effect
-
-    int reserved_8 ,
-
-    int reserved_9 ,
-
-    int reserved_10 ,
-
-    int reserved_11 ,
-
-    int reserved_12 ,
-
-    int reserved_13 ,
-
-    int reserved_14 ,
-
-    int reserved_15 ,
-
-    int reserved_16 ,
-
-    reserved_17 int : 10 whole reserved for the future is 40 bytes
 A table of cases ==
 
     size char \ [x * y \]
