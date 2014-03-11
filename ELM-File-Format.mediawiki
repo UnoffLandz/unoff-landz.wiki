@@ -118,6 +118,7 @@
 |4
 |Sint
 |the particle effect offset*
+|-
 
 |40
 |10xSint
