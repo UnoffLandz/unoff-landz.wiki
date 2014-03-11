@@ -70,6 +70,7 @@
 |The length of an light data entry in the lights list
 |-
 
+|4
 |Sint32
 |the number of light data entries in the lights list
 |-
