@@ -53,6 +53,7 @@
 |4
 |Sint32
 |The length of a structure in the 2d object list
+|-
 
 |4
 |Sint32
