@@ -124,7 +124,9 @@
 |10xSint
 |reserved
 |-
+
 !colspan="3"|* offset measured as the number of bytes from the beginning of the file
+|-
 
 |height map offset-header offset
 |array of Uint8
