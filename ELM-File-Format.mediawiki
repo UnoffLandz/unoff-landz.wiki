@@ -35,7 +35,7 @@
 |The height map offset* 
 |-
 
-|
+|4
 |Sint32
 |the length of a structure in the 3d object list (should be 144 bytes)
 |-
