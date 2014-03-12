@@ -1,4 +1,27 @@
-test
-... text text text
-[[File:example.jpg|border|caption]]
-text text text ...
+What is E3d ?
+
+E3d is a proprietary format used to create non-animated 3d objects for the Eternal Lands Client. The format is also used in the game clients for Other Life and Landes Eternelle. It's used to describe the 3d mesh of the object and the corresponding cut-out of the uv image held in a separate file, as well as the name of the uv image file. Whilst the uv image files for the Eternal Lands game use the DDS (Direct Draw Surface) format, an E3d file can specify any  commonly used raster graphics format, ie bmp, png, jpg.  However, the advantage of  the DDS format is that it can utilise the OpenGL Texture Compression extension so as decompression of the stored image is performed by the GPU. The result is that, with compatible  hardware, images can be rendered much faster than if decompression was undertaken by the CPU.
+
+How is an E3d file created ?
+
+An E3d format file is created using an export macro that is designed specifically to work with Blender 2.43 which, is an  opensource 3d modelling package that is available on both Windows and Linux platforms. However, as this version of Blender is unable to handle a uv image in the DDS format, it is used purely as a means to import from and export to an E3d file. In order to actually create or edit a file it is necessary to use a 3d modelling package that both supports DDS and is able to read and write in a format supported by Blender 2.43. Luckily, Blender supports a wide choice of export formats and is able to save in the .blend format that can be natively read by more recent versions of that package up to 2.62.
+
+Where can the E3d macro be obtained ?
+
+The macro is available as a package of files which can be downloaded from the Eternal Lands or Landes Eternelle websites. However, the Eternal Lands version generates an error "Detected version 11, expected version 10" when used to import files used by that game. However, the Landes Eternelle version appears to work successfully and is therefore recommended for use. Copies of this package can also be found at ...... 
+
+How must Blender be set up ?
+
+For Blender to be able to use the E3d macro, it requires installation of the Python scripting language. For version 2.43 of Blender, it's important to use Python 2.4 as later versions are not backwards compatible If you are also using the latest version 2.62 of Blender to undertake the creation and editing of objects, you will also need to install Python 2.6. However, when running both versions of Blender and Python under linux, you may find it difficult to get Blender to associate with the correct version of Python. Whilst Blender arguably performs better under linux, it can be easier to run 2.43 (or both versions) under Windows.
+
+When 2.43 Blender is installed under Windows, it will be placed under the C:\Program Files(x86)\Blender Foundation. Locate the E3d macro files by :
+
+a) Placing el3d_import.py and el3d_export.py under C:\Program Files\Blender Foundation\Blender243\.blender\scripts\
+
+b) Creating sub directory C:\Program Files\Blender Foundation\Blender243\.blender\scripts\el3d and placing the following files in it :
+
+_init_.py
+compress.py
+el3d_file_obj.py
+
+ 
