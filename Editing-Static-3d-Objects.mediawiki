@@ -10,18 +10,16 @@ Where can the E3d macro be obtained ?
 
 The macro is available as a package of files which can be downloaded from the Eternal Lands or Landes Eternelle websites. However, the Eternal Lands version generates an error "Detected version 11, expected version 10" when used to import files used by that game. However, the Landes Eternelle version appears to work successfully and is therefore recommended for use. Copies of this package can also be found at http://sourceforge.net/projects/unoffserver/files/Blender%20Scripts/Import%20Export%20e3d%20files/ 
 
-Where can Blender 2.43 be obtained ?
+Where can Blender be obtained ?
 
 Executables for previous versions of Blender can be downloaded from http://download.blender.org/release/
+For Blender to be able to use the E3d macro, it requires installation of the Python scripting language. For version 2.43 of Blender, it's important to use Python 2.4 as later versions are not backwards compatible. Copies of this package are available from http://www.python.org/download/releases/2.4/. If you are also using the latest version 2.62 of Blender to undertake the creation and editing of objects, you can also download it from http://download.blender.org/release/. However, will also need to install Python 2.6 which you can download from http://www.python.org/download/releases/2.6/. 
 
-How must Blender be set up ?
+Installing Blender
 
-For Blender to be able to use the E3d macro, it requires installation of the Python scripting language. For version 2.43 of Blender, it's important to use Python 2.4 as later versions are not backwards compatible If you are also using the latest version 2.62 of Blender to undertake the creation and editing of objects, you will also need to install Python 2.6. However, when running both versions of Blender and Python under linux, you may find it difficult to get Blender to associate with the correct version of Python. Whilst Blender arguably performs better under linux, it can be easier to run 2.43 (or both versions) under Windows.
+Builds of Blender are available for both Windows and linux. However, if you intend running both 2.43 and 2.62 versions of Blender under linux, you may hit difficulties to get Blender to associate with the correct version of Python. This is because most current distributions of linux rely on versions higher than 2.4 to provide critical system functionality and, whilst linux itself can cope with having two versions of Python version installed at the same time, Blender 2.43 seems to have difficulties with this. For this reason, an easier alternative is to run 2.43 (or both versions) under Windows.
 
-When 2.43 Blender is installed under Windows, it will be placed under the C:\Program Files(x86)\Blender Foundation. Locate the E3d macro files by :
+Installing the E3d Macro's
 
-a) Placing el3d_import.py and el3d_export.py under C:\Program Files\Blender Foundation\Blender243\.blender\scripts\
+Blender 2.43 is sensitive to where the E3d macro's are installed. If this is incorrect, you may receive a console message saying "Unable to locate el3d module". The correct installation requires two steps, firstly that you place el3d_import.py and el3d_export.py under C:\Program Files\Blender Foundation\Blender243\.blender\scripts\ and, secondly that you place _init_.py, compress.py and el3d_file_obj.py in C:\Program Files\Blender Foundation\Blender243\.blender\scripts\el3d\
 
-b) Placing _init_.py, compress.py and el3d_file_obj.py in C:\Program Files\Blender Foundation\Blender243\.blender\scripts\el3d\
-
- 
