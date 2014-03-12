@@ -18,10 +18,6 @@ When 2.43 Blender is installed under Windows, it will be placed under the C:\Pro
 
 a) Placing el3d_import.py and el3d_export.py under C:\Program Files\Blender Foundation\Blender243\.blender\scripts\
 
-b) Creating sub directory C:\Program Files\Blender Foundation\Blender243\.blender\scripts\el3d and placing the following files in it :
-
-_init_.py
-compress.py
-el3d_file_obj.py
+b) Placing _init_.py, compress.py and el3d_file_obj.py in C:\Program Files\Blender Foundation\Blender243\.blender\scripts\el3d\
 
  
