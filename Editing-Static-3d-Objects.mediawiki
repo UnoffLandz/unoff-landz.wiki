@@ -8,7 +8,7 @@ An E3d format file is created using an export macro that is designed specificall
 
 Where can the E3d macro be obtained ?
 
-The macro is available as a package of files which can be downloaded from the Eternal Lands or Landes Eternelle websites. However, the Eternal Lands version generates an error "Detected version 11, expected version 10" when used to import files used by that game. However, the Landes Eternelle version appears to work successfully and is therefore recommended for use. Copies of this package can also be found at ...... 
+The macro is available as a package of files which can be downloaded from the Eternal Lands or Landes Eternelle websites. However, the Eternal Lands version generates an error "Detected version 11, expected version 10" when used to import files used by that game. However, the Landes Eternelle version appears to work successfully and is therefore recommended for use. Copies of this package can also be found at http://sourceforge.net/projects/unoffserver/files/Blender%20Scripts/Import%20Export%20e3d%20files/ 
 
 How must Blender be set up ?
 
