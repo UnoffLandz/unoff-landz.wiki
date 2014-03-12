@@ -10,6 +10,10 @@ Where can the E3d macro be obtained ?
 
 The macro is available as a package of files which can be downloaded from the Eternal Lands or Landes Eternelle websites. However, the Eternal Lands version generates an error "Detected version 11, expected version 10" when used to import files used by that game. However, the Landes Eternelle version appears to work successfully and is therefore recommended for use. Copies of this package can also be found at http://sourceforge.net/projects/unoffserver/files/Blender%20Scripts/Import%20Export%20e3d%20files/ 
 
+Where can Blender 2.43 be obtained ?
+
+Executables for previous versions of Blender can be downloaded from http://download.blender.org/release/
+
 How must Blender be set up ?
 
 For Blender to be able to use the E3d macro, it requires installation of the Python scripting language. For version 2.43 of Blender, it's important to use Python 2.4 as later versions are not backwards compatible If you are also using the latest version 2.62 of Blender to undertake the creation and editing of objects, you will also need to install Python 2.6. However, when running both versions of Blender and Python under linux, you may find it difficult to get Blender to associate with the correct version of Python. Whilst Blender arguably performs better under linux, it can be easier to run 2.43 (or both versions) under Windows.
