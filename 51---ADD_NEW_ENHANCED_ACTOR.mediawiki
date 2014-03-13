@@ -8,27 +8,27 @@
 ! scope="col"| Notes
 |-
 
-|1
+|0
 |[Uint8]
 |Protocol (51)
 |-
 
-|2
+|1
 |[Uint16]
 |data length = offset 4-onwards +1
 |-
 
-|4
+|3
 |[Uint16]
 |the actor id used in YOU_ARE(3) packet
 |-
 
-|5
+|7
 |[Uint16] 
 |indicating the X map coordinates at which the actor is to be placed
 |-
 
-|7
+|11
 |[Uint16] 
 |indicating the Y map coordinates at which the actor is to be placed
 |-
