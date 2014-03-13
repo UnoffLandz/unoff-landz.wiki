@@ -127,33 +127,33 @@
 |-
 
 |header offset (124)
-|array of Uint8 =(height map offset - header offset)
-|tile map 
+|array of [Uint8] 
+|tile map (height map offset - header offset)
 |-
 
 |height map offset
-|array of Unit8 = (3d object list offset - height map offset)
-|height map
+|array of [Unit8] 
+|height map (3d object list offset - height map offset)
 |-
 
 |3d object list offset
-|array of Unit8 (length of a structure in the 3d object list x number of objects in the 3d object list)
-|3d object list
+|array of [Unit8] 
+|3d object list (length of a structure in the 3d object list x number of objects in the 3d object list)
 |-
 
 |2d object list offset
-|array of Uint8=(length of a structure in the 2d object list x number of objects in 2d object list)
-|2d object 
+|array of [Uint8]
+|2d object list (length of a structure in the 2d object list x number of objects in 2d object list)
 |-
 
 |lights list offset
-|array of Uint=(length of a structure in the light list x number of entries in the light list)
-|lights list
+|array of [Uint8]
+|lights list (length of a structure in the light list x number of entries in the light list)
 |-
 
 |particles list offset
-|array of Uint=(length of a structure in the particles list x number of entries in the particles list)
-|particles list
+|array of [Uint8]
+|particles list (length of a structure in the particles list x number of entries in the particles list)
 |-
 
 |}
