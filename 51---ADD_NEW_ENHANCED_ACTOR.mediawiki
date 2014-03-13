@@ -15,7 +15,7 @@
 
 |2
 |[Uint16]
-|data length +1
+|data length = offset 4-onwards +1
 |-
 
 |4
