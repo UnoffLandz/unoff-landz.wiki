@@ -87,8 +87,8 @@
 |-
 
 |61
-|3xUnit8
-|reserved
+|3x Uint8
+|reserved(length of a structure in the particles list x number of entries in the particles listint)
 |-
 
 |64
@@ -127,32 +127,32 @@
 |-
 
 |header offset (124)
-|array of [Uint8] 
+|array of Uint8 
 |tile map 
 |-
 
 |height map offset
-|array of [Unit8] 
+|array of Unit8 
 |height map 
 |-
 
 |3d object list offset
-|array of [Unit8] 
+|array of Uint8 
 |3d object list 
 |-
 
 |2d object list offset
-|array of [Uint8]
+|array of Uint8
 |2d object list 
 |-
 
 |lights list offset
-|array of [Uint8]
+|array of Uint8
 |lights list 
 |-
 
 |particles list offset
-|array of [Uint8]
+|array of Uint8
 |particles list 
 |-
 
