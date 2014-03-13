@@ -3,7 +3,7 @@
 !colspan="5"|Server To Client Message
 
 |-
-! scope="col"| Position
+! scope="col"| Offset
 ! scope="col"| Byte
 ! scope="col"| Value
 ! scope="col"| Notes
