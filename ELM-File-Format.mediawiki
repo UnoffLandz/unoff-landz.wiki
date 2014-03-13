@@ -24,11 +24,11 @@
 |-
 
 |Sint32
-|The tile map offset*
+|The tile map offset
 |-
 
 |Sint32
-|The height map offset* 
+|The height map offset
 |-
 
 |Sint32
@@ -40,7 +40,7 @@
 |-
 
 |Sint32
-|The 3d object list offset*
+|The 3d object list offset
 |-
 
 |Sint32
@@ -52,7 +52,7 @@
 |-
 
 |Sint32
-|The 2d object list offset*
+|The 2d object list offset
 |-
 
 |Sint32
@@ -64,7 +64,7 @@
 |-
 
 |Sint32
-|The lights list offset*
+|The lights list offset
 |-
 
 |Uint8
@@ -96,14 +96,14 @@
 |-
 
 |Sint
-|the particle effect offset*
+|the particle effect offset
 |-
 
 |10xSint
 |reserved
 |-
 
-!colspan="3"|* offset measured as the number of bytes from the beginning of the file
+!colspan="3"|Data arrays
 |-
 
 |array of Uint8 =(height map offset - header offset)
@@ -115,11 +115,19 @@
 |-
 
 |array of Unit8 (length of a structure in the 3d object list x number of objects in the 3d object list)
-|3d object map
+|3d object list
 |-
 
 |array of Uint=(length of a structure in the 2d object list x number of objects in 2d object list)
-|2d object map
+|2d object 
+|-
+
+|array of Uint=(length of a structure in the light list x number of entries in the light list)
+|lights list
+|-
+
+|array of Uint=(length of a structure in the particles list x number of entries in the particles list)
+|particles list
 |-
 
 |}
