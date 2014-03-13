@@ -126,7 +126,7 @@
 |reserved
 |-
 
-|header offset
+|header offset (124)
 |array of Uint8 =(height map offset - header offset)
 |tile map 
 |-
