@@ -1,131 +1,162 @@
 {| class="wikitable" 
 
 |-
+! scope="col"| Offset
 ! scope="col"| Data Type
 ! scope="col"| Explanation
 |-
 !colspan="3"|The first 124 bytes are the file header
 |-
 
+|0
 |4x Uint8
 | The file identification code (should be 'elmf')
 |-
 
+|4
 |Sint32
 |The map x axis measured in steps
 |-
 
+|8
 |Sint32
 |The map y axis measured in steps
 |-
 
+|12
 |Sint32
 |The header length offset* (should be 124 bytes)
 |-
 
+|16
 |Sint32
 |The tile map offset
 |-
 
+|20
 |Sint32
 |The height map offset
 |-
 
+|24
 |Sint32
 |the length of a structure in the 3d object list (should be 144 bytes)
 |-
 
+|28
 |Sint32
 |the number of structures in the 3d object list
 |-
 
+|32
 |Sint32
 |The 3d object list offset
 |-
 
+|36
 |Sint32
 |The length of a structure in the 2d object list
 |-
 
+|40
 |Sint32
 |the number of structures in the 2d object list
 |-
 
+|44
 |Sint32
 |The 2d object list offset
 |-
 
+|48
 |Sint32
 |The length of an light data entry in the lights list
 |-
 
+|52
 |Sint32
 |the number of light data entries in the lights list
 |-
 
+|56
 |Sint32
 |The lights list offset
 |-
 
+|60
 |Uint8
 |1=dungeon (no night/day/clouds/reflection on water), 2=external (subject to day/night/clouds/reflection on water)
 |-
 
+|61
 |3xUnit8
 |reserved
 |-
 
+|64
 |32float
 |level of red ambient light
 |-
 
+|68
 |32float
 |level of green ambient light
 |-
 
+|72
 |32float
 |level of blue ambient light
 |-
 
+|76
 |Sint
 |length of the structure in the particle list
 |-
 
+|80
 |Sint
 |number of the particle effect
 |-
 
+|84
 |Sint
 |the particle effect offset
 |-
 
-|10xSint
+|88
+|9xSint
 |reserved
 |-
 
 !colspan="3"|Data arrays
 |-
 
+|header offset
 |array of Uint8 =(height map offset - header offset)
 |tile map 
 |-
 
+|height map offset
 |array of Unit8 = (3d object list offset - height map offset)
 |height map
 |-
 
+|3d object list offset
 |array of Unit8 (length of a structure in the 3d object list x number of objects in the 3d object list)
 |3d object list
 |-
 
-|array of Uint=(length of a structure in the 2d object list x number of objects in 2d object list)
+|2d object list offset
+|array of Uint8=(length of a structure in the 2d object list x number of objects in 2d object list)
 |2d object 
 |-
 
+|lights list offset
 |array of Uint=(length of a structure in the light list x number of entries in the light list)
 |lights list
 |-
 
+|particles list offset
 |array of Uint=(length of a structure in the particles list x number of entries in the particles list)
 |particles list
 |-
