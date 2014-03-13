@@ -126,9 +126,6 @@
 |reserved
 |-
 
-!colspan="3"|Data arrays
-|-
-
 |header offset
 |array of Uint8 =(height map offset - header offset)
 |tile map 
