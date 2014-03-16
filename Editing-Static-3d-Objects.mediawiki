@@ -21,5 +21,5 @@ Builds of Blender are available for both Windows and linux. However, if you inte
 
 Installing the E3d Macro's
 
-Blender 2.43 is sensitive to where the E3d macro's are installed. If this is incorrect, you may receive a console message saying "Unable to locate el3d module". The correct installation requires two steps, firstly that you place el3d_import.py and el3d_export.py under C:\Program Files\Blender Foundation\Blender243\.blender\scripts\ and, secondly that you place _init_.py, compress.py and el3d_file_obj.py in C:\Program Files\Blender Foundation\Blender243\.blender\scripts\el3d\
+Blender 2.43 is sensitive to where the E3d macro's are installed. If this is incorrect, you may receive a console message saying "Unable to locate el3d module". The correct installation requires two steps, firstly that you place el3d_import.py and el3d_export.py under C:\Program Files\Blender Foundation\Blender243\.blender\scripts\ and, secondly that you place _init_.py, compress.py, optimizer.py and el3d_file_obj.py in C:\Program Files\Blender Foundation\Blender243\.blender\scripts\el3d\
 
