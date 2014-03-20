@@ -1,0 +1,78 @@
+File Format E3D
+Magic NUMBER: e3dx
+Describe Version : 1.0.0.0
+LITTLE ENDIAN File Format
+
+The file format has the following sections:
+unknown
+
+    OFFSET 0:
+
+4 bytes with the magic number (ASCII 7 - bit format ) must be e3dx
+
+    OFFSET 4:
+
+4 bytes with the version of E3D format currently . 1 0 0 0
+
+    OFFSET 8:
+
+int header_offset : The position of the beginning of the header in the file.
+
+    12-27 OFFSET:
+
+With unknown information .
+header
+
+OFFSET 28 40 HEADER size of the header file in :
+
+    int vertex_no , position numbers 0 vertex (vertices) in the file
+    vertex_size int; 4 position size of a vertex
+    vertex_offset int; 8 position starting position of the vertex list
+
+    int index_no , position number 12 in the index file
+    index_size int , an index size , position 2 or 4 16
+    index_offset int; position 20 starting position of the index list
+
+    int material_no , position 24 number of " material" in the file
+    material_size int; 28 size of a material position
+    int material_offset position 32 position in the list of material in the file
+    char vertex_options ; vertex position 36 options , it changes how interprets the vertex list for this material, I do not know how
+
+    reserved_1 chariot position 37 not used
+    reserved_2 chariot position 38 not used
+    reserved_3 chariot position 39 not used
+
+List of VERTEX
+
+* Offset : in the header , normally 68 * number of elements in the header * size of an element in the header , 16 bytes
+VERTEX :
+
+An array of four floating unknown but use in x, y and z
+List of INDICES
+
+* Offset : in the header , changing * number of elements in the header * size of an element in the header , 2 or 4 bytes
+INDEX
+
+index index is probably in the vertex list of
+
+    if the size is 2 , an unsigned short
+    if the size is 4 , an unsigned
+
+LIST OF MATERIALS
+
+* Offset : in the header , * number of elements in the header * size of an element in the header of 172 bytes
+MATERIAL
+
+    int options , use unknown position 0
+    material_name char [ 128 ] 4 position of the texture name ( and its file ) for this portion of the object
+    min_x float , position 132
+    min_y float , position 136
+    min_z float , position 140
+    max_x float , position 144
+    max_y float , position 148
+    max_z float , position 152
+        extrimités of the object, when using the texture might
+    triangles_min_index int; position 156 use unknown
+    triangles_max_index int; use position 160 unknown
+    int index , position 164 unknown use, certainly the first to use INDEX
+    int count ; position 168 number of indices used
