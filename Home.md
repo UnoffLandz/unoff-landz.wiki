@@ -11,6 +11,6 @@ Welcome to the unoff-landz wiki!
 
 **Other**
 *[Creating and editing static 3d objects](https://github.com/UnoffLandz/unoff-landz/wiki/Editing-Static-3d-Objects)
-*
+*[client stats codes](https://github.com/UnoffLandz/unoff-landz/wiki/Stats-codes)
 
 ![alternate text](https://sourceforge.net/images/icon_linux.gif)
