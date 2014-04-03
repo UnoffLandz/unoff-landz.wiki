@@ -1,6 +1,7 @@
 Welcome to the unoff-landz wiki!
 
 **Server to Client Protocol**
+* [7 SIT_DOWN](https://github.com/UnoffLandz/unoff-landz/wiki/7-SIT_DOWN)
 * [19 HERE_YOUR_INVENTORY](https://github.com/UnoffLandz/unoff-landz/wiki/19-HERE_YOUR_INVENTORY)
 * [51 ADD_NEW_ENHANCED_ACTOR](https://github.com/UnoffLandz/unoff-landz/wiki/51---ADD_NEW_ENHANCED_ACTOR)
 
