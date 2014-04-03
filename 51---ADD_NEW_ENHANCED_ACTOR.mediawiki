@@ -3,7 +3,7 @@
 !colspan="5"|Server To Client Message
 
 |-
-||| width="300"|
+||| width="1000"|
 ! scope="col"| Offset
 ! scope="col"| Data Type
 ! scope="col"| Purpose
