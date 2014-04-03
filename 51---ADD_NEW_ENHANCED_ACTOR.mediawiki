@@ -15,12 +15,12 @@
 
 |1
 |[Uint16]
-|data length = offset 4-onwards +1
+|data length = packet length - 2
 |-
 
 |3
 |[Uint16]
-|the actor id used in YOU_ARE(3) packet
+|the actor id used in the YOU_ARE packet
 |-
 
 |5
