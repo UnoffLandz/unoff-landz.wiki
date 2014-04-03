@@ -11,7 +11,7 @@
 
 |0
 |[Uint8]
-!style="width: 75%|Protocol 
+!style="width: 10%|Protocol 
 |51
 |-
 
