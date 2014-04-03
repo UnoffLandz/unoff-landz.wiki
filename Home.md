@@ -5,7 +5,7 @@ Welcome to the unoff-landz wiki!
 * [19 HERE_YOUR_INVENTORY](https://github.com/UnoffLandz/unoff-landz/wiki/19-HERE_YOUR_INVENTORY)
 * [51 ADD_NEW_ENHANCED_ACTOR](https://github.com/UnoffLandz/unoff-landz/wiki/51---ADD_NEW_ENHANCED_ACTOR)
 
-**File Formats
+**File Formats**
 * [e3d file format](https://github.com/UnoffLandz/unoff-landz/wiki/E3D-File-Format)
 
 
