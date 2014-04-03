@@ -65,7 +65,7 @@
 
 |17
 |[Uint8] 
-|shirt type
+|shirt type (black=0, blue=1, brown=2, grey=3, green=4, light brown=5, orange=6, pink=7, purple=8, red=9, white=10, yellow=11, leather=12, iron chain=13, steel chain=14, titanium chain=15, iron plate=16, augmented leather=17, fur=18, steel plate=19, titanium plate=20, bronze plate=21
 |-
 
 |18
