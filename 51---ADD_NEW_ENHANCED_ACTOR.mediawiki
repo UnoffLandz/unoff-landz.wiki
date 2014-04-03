@@ -5,6 +5,7 @@
 |-
 ! scope="col"| Offset
 ! scope="col"| Data Type
+! scope="col"| Purpose
 ! scope="col"| Description
 |-
 
@@ -15,137 +16,164 @@
 
 |1
 |[Uint16]
-|data length = packet length - 2
+|data length 
+|packet length - 2
 |-
 
 |3
 |[Uint16]
-|the actor id used in the YOU_ARE packet
+|actor id 
+|as used in the YOU_ARE packet
 |-
 
 |5
 |[Uint16] 
-|indicating the X map coordinates at which the actor is to be placed
+|actor x map coordinate
+|
 |-
 
 |7
 |[Uint16] 
-|indicating the Y map coordinates at which the actor is to be placed
+|actor y map coordinate
+|
 |-
 
 |9
-|[Uint16] 
-|indicating the Z map coordinates at which the actor is to be placed
+|[Uint16]
+|actor z map coordinate 
+|
 |-
 
 |11
 |[Uint16] 
+|actor rotation
 |indicating the rotation of the actor the actor, ie 0, 45, 90, 135, 180 degrees
 |-
 
 |13
 |[Uint8] 
-|character race (human, dwarf, gnome, elf, orchan, dragoni)
+|character race 
+|
 |-
 
 |14
 |[byte] 
 |unused
+|
 |-
 
 |15
 |[Uint8] 
-|skin type (brown=0, normal=1, pale=2, tan=3, dark blue=4, white=5)
+|skin type 
+|brown=0, normal=1, pale=2, tan=3, dark blue=4, white=5
 |-
 
 |16
 |[Uint8] 
-|hair type (black=0, blond=1, brown=2, grey=3, red=4, white=5, blue=6, green=7, purple=8, dark brown=9, strawberry=10, light blond=11, dirty blond=12, brown grey=13, dark grey=14, dark red=15)
+|hair type 
+|black=0, blond=1, brown=2, grey=3, red=4, white=5, blue=6, green=7, purple=8, dark brown=9, strawberry=10, light blond=11, dirty blond=12, brown grey=13, dark grey=14, dark red=15
 |-
 
 |17
 |[Uint8] 
-|shirt type (black=0, blue=1, brown=2, grey=3, green=4, light brown=5, orange=6, pink=7, purple=8, red=9, white=10, yellow=11, leather=12, iron chain=13, steel chain=14, titanium chain=15, iron plate=16, augmented leather=17, fur=18, steel plate=19, titanium plate=20, bronze plate=21)
+|shirt type 
+|black=0, blue=1, brown=2, grey=3, green=4, light brown=5, orange=6, pink=7, purple=8, red=9, white=10, yellow=11, leather=12, iron chain=13, steel chain=14, titanium chain=15, iron plate=16, augmented leather=17, fur=18, steel plate=19, titanium plate=20, bronze plate=21
 |-
 
 |18
 |[Uint8] 
-|pants type (black=0, blue=1, brown=2, dark brown=3, grey=4, green=5, light brown=6, red=7, white=8, leather=9, iron cuisses=10, fur=11, steel cuisses=12, titanium cuisses=13, bronze cuisses=14, augmented leather cuisses=15)
+|pants type
+|black=0, blue=1, brown=2, dark brown=3, grey=4, green=5, light brown=6, red=7, white=8, leather=9, iron cuisses=10, fur=11, steel cuisses=12, titanium cuisses=13, bronze cuisses=14, augmented leather cuisses=15
 |-
 
 |19
 |[Uint8] 
-|boots type (black=0, brown=1, dark brown=2, dull brown=3, light brown=4, orange=5, leather=6, fur=7, iron greave=8, steel greave=9, titanium greave=10, bronze greave=11, augmented leather greave=12)
+|boots type
+|black=0, brown=1, dark brown=2, dull brown=3, light brown=4, orange=5, leather=6, fur=7, iron greave=8, steel greave=9, titanium greave=10, bronze greave=11, augmented leather greave=12
 |-
 
 |20
 |[Uint8] 
-|head type (0-4)
+|head type 
+|0-4
 |-
 
 |21
 |[Uint8] 
-|shield type (wood=0, enhanced wood=1, iron=2, steel=3, titanium=4, bronze=5, unused=6, arrow quiver=7, unused=8-10, none=11, unused=12, bolts quiver=13)
+|shield type
+|wood=0, enhanced wood=1, iron=2, steel=3, titanium=4, bronze=5, unused=6, arrow quiver=7, unused=8-10, none=11, unused=12, bolts quiver=13
 |-
 
 |21
 |[Uint8] 
-|weapon type (none=0, swords=1-7, staffs=8-11, hammer=12-13, pickaxe=4, fire sword 1=15, fire sword 2=16, ice sword 2=17, fire sword 3=18, ice sword 3=19, magic sword 3=20, fire sword 4=21, ice sword 4=22, magic sword 4=23, thermal sword 4=24, fire sword 5=25, ice sword 5=26, magic sword 5=27, thermal sword 5=28, fire sword 6=29, ice sword 6=30, magic sword 6=31, thermal sword 6=32, fire sword 7=33, ice sword 7=34, magic sword 7=35, thermal sword 7=36, magic pickaxe=37, iron battle axe=38, steel battle axe=39, titanium battle axe=40, iron battle axe fire=41, steel battle axe ice=42, steel battle axe fire=43, titanium battle axe ice=44, titanium battle axe fire=45, titanium battle axe=46, fur gloves=47, leather gloves=48, bone=49, stick=50, emerald claymore=51, cutlass=52, sun breaker=53, orc slayer=54, eagle wing=55, rapier=56, jagged sabre=57, bronze sword=58, long bow=64, short bow=65, recurve bow=66, elven bow=67, cross bow=68)
+|weapon type 
+|none=0, swords=1-7, staffs=8-11, hammer=12-13, pickaxe=4, fire sword 1=15, fire sword 2=16, ice sword 2=17, fire sword 3=18, ice sword 3=19, magic sword 3=20, fire sword 4=21, ice sword 4=22, magic sword 4=23, thermal sword 4=24, fire sword 5=25, ice sword 5=26, magic sword 5=27, thermal sword 5=28, fire sword 6=29, ice sword 6=30, magic sword 6=31, thermal sword 6=32, fire sword 7=33, ice sword 7=34, magic sword 7=35, thermal sword 7=36, magic pickaxe=37, iron battle axe=38, steel battle axe=39, titanium battle axe=40, iron battle axe fire=41, steel battle axe ice=42, steel battle axe fire=43, titanium battle axe ice=44, titanium battle axe fire=45, titanium battle axe=46, fur gloves=47, leather gloves=48, bone=49, stick=50, emerald claymore=51, cutlass=52, sun breaker=53, orc slayer=54, eagle wing=55, rapier=56, jagged sabre=57, bronze sword=58, long bow=64, short bow=65, recurve bow=66, elven bow=67, cross bow=68
 |-
 
 |22
 |[Uint8] 
-|cape type (black=0, blue=1, blue grey=2, brown=3, brown grey=4, grey=5, green=6, green grey=7, purple=8, white=9, fur=10, gold=11, red=12, orange=13, mod=14, derin=15, ravenod=16, placid=17, lord vermor=18, aislinn=19, soldus=20, lotharion=21, learner=22, none=30)
+|cape type 
+|black=0, blue=1, blue grey=2, brown=3, brown grey=4, grey=5, green=6, green grey=7, purple=8, white=9, fur=10, gold=11, red=12, orange=13, mod=14, derin=15, ravenod=16, placid=17, lord vermor=18, aislinn=19, soldus=20, lotharion=21, learner=22, none=30
 |-
 
 |23
 |[Uint8] 
-|helmet type (iron helm=0, fur hat=1, leather helm=2, racoon hat=3, skunk hat=4, crown of mana=5, crown of life=6, steel helm=7, titanium helm=8, bronze helm=9, unused=10-19, none=20)
+|helmet type 
+|iron helm=0, fur hat=1, leather helm=2, racoon hat=3, skunk hat=4, crown of mana=5, crown of life=6, steel helm=7, titanium helm=8, bronze helm=9, unused=10-19, none=20
 |-
 
 |24
 |[Uint8] 
 |frame type
+|
 |-
 
 |25
 |[Uint16] 
 |maximum health
+|
 |-
 
 |27
 |[Uint16] 
 |current health
+|
 |-
 
 |28
 |[Uint8] 
-|character type, ie human controlled, npc, 
+|character type
+| 
 |-
 
 |29
-|[array of char] 
-|string terminated by ascii 0 (NULL) consisting of the character name plus guildname, separated by ascii 32 (space)
+|[string]
+|character and guild name 
+|character and guild name are separated by an ascii 32 (space) and string is terminated by ascii 0 (NULL) 
 |-
 
 |
 |[byte]
-|unknown (use value 0)
+|unknown 
+|use value 0
 |-
 
 |
 |[byte] 
-|unknown (use value 64)
+|unknown 
+|use value 64
 |-
 
 |
 |[byte] 
-|unknown (use value 255)
+|unknown 
+|use value 255
 |-
 
 |
 |[byte] 
-|unknown (use value 64)
+|unknown
+|use value 64
 |-
 |}
 
