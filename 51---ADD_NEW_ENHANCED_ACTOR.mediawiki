@@ -23,14 +23,130 @@
 |the actor id used in YOU_ARE(3) packet
 |-
 
-|7
+|5
 |[Uint16] 
 |indicating the X map coordinates at which the actor is to be placed
 |-
 
-|11
+|7
 |[Uint16] 
 |indicating the Y map coordinates at which the actor is to be placed
 |-
+
+|9
+|[Uint16] 
+|indicating the Z map coordinates at which the actor is to be placed
+|-
+
+|11
+|[Uint16] 
+|indicating the rotation of the actor the actor, ie 0, 45, 90, 135, 180 degrees
+|-
+
+|13
+|[Uint8] 
+|character race (human, dwarf, gnome, elf, orchan, dragoni)
+|-
+
+|14
+|[byte] 
+|unused
+|-
+
+|15
+|[Uint8] 
+|skin type
+|-
+
+|16
+|[Uint8] 
+|hair type
+|-
+
+|17
+|[Uint8] 
+|shirt type
+|-
+
+|18
+|[Uint8] 
+|pants type
+|-
+
+|19
+|[Uint8] 
+|boots type
+|-
+
+|20
+|[Uint8] 
+|head type
+|-
+
+|21
+|[Uint8] 
+|shield type
+|-
+
+|21
+|[Uint8] 
+|weapon type
+|-
+
+|22
+|[Uint8] 
+|cape type
+|-
+
+|23
+|[Uint8] 
+|helmet type
+|-
+
+|24
+|[Uint8] 
+|frame type
+|-
+
+|25
+|[Uint16] 
+|maximum health
+|-
+
+|27
+|[Uint16] 
+|current health
+|-
+
+|28
+|[Uint8] 
+|character type, ie human controlled, npc, 
+|-
+
+|29
+|[array of char] 
+|string terminated by ascii 0 (NULL) consisting of the character name plus guildname, separated by ascii 32 (space)
+|-
+
+|
+|[byte]
+|unknown (use value 0)
+|-
+
+|
+|[byte] 
+|unknown (use value 64)
+|-
+
+|
+|[byte] 
+|unknown (use value 255)
+|-
+
+|
+|[byte] 
+|unknown (use value 64)
+|-
+
 
 |}
