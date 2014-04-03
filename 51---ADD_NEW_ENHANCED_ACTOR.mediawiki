@@ -5,7 +5,7 @@
 |-
 ! scope="col"| Offset
 ! scope="col"| Data Type
-! width="2000" scope="col"| Purpose
+! scope="col"| Purpose_____
 ! scope="col"| Description
 |-
 
