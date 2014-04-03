@@ -56,6 +56,13 @@
 |15
 |[Uint8] 
 |skin type
+BROWN		0
+NORMAL		1
+PALE		2
+TAN		3
+DARK_BLUE	4
+SKIN_WHITE	5	
+
 |-
 
 |16
@@ -147,6 +154,15 @@
 |[byte] 
 |unknown (use value 64)
 |-
-
-
 |}
+
+Skin types
+BROWN		0
+NORMAL		1
+PALE		2
+TAN		3
+DARK_BLUE	4
+SKIN_WHITE	5	
+
+
+
