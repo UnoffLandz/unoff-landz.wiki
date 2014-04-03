@@ -5,12 +5,12 @@
 |-
 ! scope="col"| Offset
 ! scope="col"| Data Type
-! scope="col"| Purpose
+! scope="col" style="width:200px"| Purpose
 ! scope="col"| Description
 |-
 
 |0
-|[Uint8]||style="width:200px"
+|[Uint8]||
 |Protocol (51)
 |-
 
