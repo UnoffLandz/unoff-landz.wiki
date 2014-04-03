@@ -28,20 +28,20 @@
 
 |5
 |[Uint16] 
-|actor x map coordinate
-|
+|x axis 
+|actor map position
 |-
 
 |7
 |[Uint16] 
-|actor y map coordinate
-|
+|y axis
+|actor map position
 |-
 
 |9
 |[Uint16]
-|actor z map coordinate 
-|
+|z axis
+|actor map position 
 |-
 
 |11
