@@ -12,7 +12,7 @@
 |0
 |[Uint8]
 |Protocol 
-|51=add_new_enhanced_actor
+|51
 |-
 
 |1
