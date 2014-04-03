@@ -55,14 +55,7 @@
 
 |15
 |[Uint8] 
-|skin type
-BROWN		0
-NORMAL		1
-PALE		2
-TAN		3
-DARK_BLUE	4
-SKIN_WHITE	5	
-
+|skin type (brown=0, normal=1, pale=2, tan=3, dark blue=4, white=5)
 |-
 
 |16
