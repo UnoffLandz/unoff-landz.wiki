@@ -10,7 +10,7 @@
 |-
 
 |0
-|[Uint8]width="1000"
+|[Uint8]||style="width:200px"
 |Protocol (51)
 |-
 
