@@ -6,7 +6,7 @@ object_id     Multiplier  Event
 1             1           1:100
 2             1.1         1:50
 3             0.9         1:10
-
+---------------------------------------------------------------------------------------
 idea - stealth - the ability to get close to another char (or creature) without being seen
 
     affected by clothes worn
@@ -16,25 +16,21 @@ idea - stealth - the ability to get close to another char (or creature) without 
     affected by speed of approach to target
     magic spells can temporarily increase stealth
     Different races have different stealth levels
-
+---------------------------------------------------------------------------------------
 idea - race attributes
 
-humans   stealth=0  night_sight=0 walk_speed=1 carry=1 food_consumption=1 cold_resistance=1 max_age=0
-elves    stealth=2  night_sight=2 walk_speed=1 carry=0 food_consumption=0 cold_resistance=0 max_age=0
-dwarves  stealth=0  night_sight=2 walk_speed=0 carry=2 food_consumption=2 cold_resistance=2 max_age=2
-gnomes   stealth=1  night_sight=0 walk_speed=0 carry=0 food_consumption=0 cold_resistance=1 max_age=2
-dragoni  stealth=2  night_sight=1 walk_speed=2 carry=1 food_consumption=1 cold_resistance=0 max_age=1
-orchan   stealth=1  night_sight=1 walk_speed=2 carry=2 food_consumption=2 cold_resistance=2 max_age=1
-
-humans   damage_resistance=1 learning=1
-elves    damage_resistance=0 learning=2
-dwarves  damage_resistance=2 learning=1
-gnomes   damage_resistance=1 learning=0
-dragoni  damage_resistance=0 learning=2
-orchan   damage_resistance=2 learning=0
-
-NB Also include day-sight, disease resistance
-
+stealth  
+day sight
+night sight 
+walk speed 
+carry
+food consumption 
+heat resistance
+cold resistance 
+max age
+damage resistance 
+disease resistance
+---------------------------------------------------------------------------------------
 idea - stamps letters and parcels
 
         players must buy stamps to send a message(letter) or parcel to an offline char.
@@ -42,7 +38,7 @@ idea - stamps letters and parcels
         stamps can be 1st, 2nd or 3rd class depending on whether items are delivered, same day, 24hrs, 48hrs
         parcel prices depend on weight
         letter prices on number of bytes
-
+---------------------------------------------------------------------------------------
 idea - player run channels
 
         player must buy a channel license from NPC.
@@ -58,7 +54,7 @@ idea - player run channels
                           auto kick on word list
                           auto info on query
                           shit list
-
+---------------------------------------------------------------------------------------
 idea - 3 perm chans :
 
         Nub - Excluded can't see or comment
