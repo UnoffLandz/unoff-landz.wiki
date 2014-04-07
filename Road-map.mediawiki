@@ -10,45 +10,57 @@
 | Bug
 | new items in bag are being put at slot 9 rather than slot 0
 | current
+
 |-
 | Bags
 | add proximity test to bag poof function in protocol.c
 | current
+
 |-
 | Bags
 | bag poof time needs to be #define
 | current
+
 |-
 | Bags
 | when creating bag, if there's an existing bag at that location then reuse
 | current
+
 |-
 | Bags
 | put contents in bag
 | current
+
 |-
 | Bags
 | bag examine
 | current
+
 |-
 | Bags
 | bag pick up
 | current
+
 |-
 | Bags
 | broadcast bag create/poof
 | current
+
 |-
 | Bags
 | use GET_BAGS_LIST protocol to send existing bags to client when char logs on
 | current
+
+|-
 | Bags
 | code hooks to allow different bag poofs for each race
 | feature consideration
+
 |-
 | Bags
 | code hook to allow curse event on opening the bag
 | feature consideration
+
 |-
 | Bags
 | code hook to enable timed curse event on bag
