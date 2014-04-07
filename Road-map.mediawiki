@@ -286,7 +286,7 @@
 
 |-
 |SS
-|#afk command
+|afk command
 |phase x
 
 |-
