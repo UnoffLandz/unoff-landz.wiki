@@ -239,7 +239,101 @@
 |-
 |Advanced Stats
 |record total items harved, eaten, mixed, poofed in database which includes a time value so we have the stats for last hour, day, week etc
-|
+|phase 9
+
+|-
+|colspan="3" | Improved path finding
+
+|-
+|pathfind
+|stop chars occupying same square when moving
+|phase 10
+
+|-
+|pathfind
+|pathfinding takes account of tile type so prioritises fastest type
+|phase 10
+
+|-
+|pathfind
+|char speeds up/slows down depending on tile type
+|phase 10
+
+|-
+|colspan="3" | Asynchronous operations
+
+|-
+|Asynch
+|implement asynchronous movement  
+|phase 11
+
+|-
+|Asynch
+|implement asynchronous harvesting 
+|phase 11
+
+|-
+|colspan="3" | Cheesebots
+
+|-
+|cheese
+|implement cheesebot Maxine
+|phase 12
+
+|-
+|cheese
+|implement cheesebot Burn
+|phase 12
+
+|-
+|cheese
+|implement cheesebot Raz
+|phase 12
+
+|-
+|colspan="3" | ip Tracking
+
+|-
+|ip
+|establish database table to track ip record for each player
+|phase 13
+
+|-
+|colspan="3" | guild handling
+
+|-
+|guilds
+|implement guild creation
+|phase 14
+
+|-
+|guilds
+|implement guild website in guild db table 
+|phase 14
+
+|-
+|guilds
+|implement connection list in struct array (chat broadcast efficiency)
+|phase 14
+
+|-
+|guilds
+|implement shit list for guilds to prevent incoming #IG
+|phase 14
+
+|-
+|guilds
+|guilds to color code other guild tags
+|phase 14
+
+|-
+|guilds
+|guild bank account
+|feature consideration
+
+|-
+|guild dues
+|feature consideration
 
 |-
 |colspan="3" | SUNDRY SHITZ
