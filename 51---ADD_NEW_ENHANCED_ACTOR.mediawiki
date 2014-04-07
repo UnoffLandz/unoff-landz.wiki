@@ -149,23 +149,23 @@
 
 |29
 |[string]
-|character and guild name 
+|character/guild name 
 |character and guild name are separated by an ascii 32 (space) and string is terminated by ascii 0 (NULL) 
 |-
 
-|
+|30+character/guild name offset
 |[byte]
 |unknown 
 |use value 0
 |-
 
-|
+|+2
 |[byte] 
 |unknown 
 |use value 64
 |-
 
-|
+|+3
 |[byte] 
 |unknown 
 |use value 255
