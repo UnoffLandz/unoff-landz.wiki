@@ -1,5 +1,5 @@
-CURRENT
-------------------------------------------------------
+
+--------------CURRENT-----------------------------------------------------
 a) new items in bag are being put at slot 9 rather than slot 0
 b) add proximity test to bag poof function in protocol.c
 c) bag poof time needs to be #define
