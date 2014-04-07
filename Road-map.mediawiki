@@ -169,39 +169,134 @@
 |implement death bags
 |phase 5
 
+|-
+|colspan="3" | TIME
+
+|-
+|time
+|establish server gametime of day
+|phase 6
+
+|-
+|time
+|establish server gameday, month, year
+|phase 6
+
+|-
+|time
+|establish server season
+|phase 6
+
+|-
+|time
+|send server gametime to client
+|phase 6
+
+|-
+|time
+|implement day/night vis modifier to character visual proximity
+|phase 6
+
+|-
+|time
+| send gameday, month, year message at login
+|phase 6
+
+|-
+|time
+|implement #command to find gametime day, month, year, season
+|phase 6
+
+|-
+|time
+|implement seasonal harving effect
+|phase 6
+
+|-
+|colspan="3" | TOOLS
+
+|-
+|tools
+|ship/unship items from inventory
+|phase 7
+
+|-
+|tools
+|Sort bug of female chars having head bands when created.
+|phase 7
+
+|-
+|colspan="3" | MAIL
+
+|-
+|mail
+|implementation of offline messaging using stamps, letters and postbox npc
+|phase 8
+
+|-
+|colspan="3" | ADVANCED STATS
+
+|-
+|Advanced Stats
+|record total items harved, eaten, mixed, poofed in database which includes a time value so we have the stats for last hour, day, week etc
+|
+
+|-
+|colspan="3" | SUNDRY SHITZ
+
+|-
+|SS
+| in login function, where map can't be found, just remove client rather than stop server
+| phase X
+
+|-
+|SS
+|implement turn left/right
+| phase X
+
+|-
+|SS
+|implement #PING
+|phase x
+
+|-
+|SS
+|log guild chat and local chat
+|phase x
+
+|-
+|SS
+|beam in neiva map isn't automatic, ie you shouldn't have to point and click at it
+|phase x
+
+|-
+|SS
+|joined guild in #details shows 1970 where a guild hasn't been joined
+|phase x
+
+|-
+|SS
+|motd needs to show [none] on date last char created when server first boots.
+|phase x
+
+|-
+|SS
+| do we need chan_id element in channel struct. surely we can use the array element number ?
+| phase x
+
+|-
+|SS
+|#afk command
+|phase x
+
+|-
+|SS
+|change dynamic struct arrays to static struct arrays
+|phase x
+
+|-
+|SS
+|client struct array should not use the sock as the array element as the server may create socks above the max_client value.
+| phase x
+
 {|
-
-* ------TIME ---------------------------------------------------
-* a) establish server gametime of day,
-* b) establish server gameday, month, year
-* c) establish server season
-* d) send server gametime to client
-* e) implement day/night vis modifier to character visual proximity
-* f) send gameday, month, year message at login
-* g) implement #command to find gametime day, month, year, season
-* h) implement seasonal harving effect
-
-* --------------clothes/tools-------------------------------------------------
-* a) ship/unship items from inventory
-* b) Sort bug of female chars having head bands when created.
-
-* --------------mail ----------------------------------------------------------
-* a) implementation of offline messaging using stamps, letters and postbox npc
-
-* -------------- sundry shitz --------------------------------------------------
-* a) in login function, where map can't be found, just remove client rather than stop server
-* b) implement turn left/right
-* c) implement #PING
-* d) log guild chat and local chat
-* e) beam in neiva map isn't automatic, ie you shouldn't have to point and click at it
-* f) joined guild in #details shows 1970 where a guild hasn't been joined
-* g) motd needs to show [none] on date last char created when server first boots.
-* h) do we need chan_id element in channel struct. surely we can use the array element number ?
-* i) #afk command
-* j) change dynamic struct arrays to static struct arrays
-* k) client struct array should not use the sock as the array element as the server may create socks
-* above the max_client value.
-
-* ----------------advanced stats-------------------------------------------------------------------
-* a) record total items harved, eaten, mixed, poofed in database which includes a time value so we have
-* the stats for last hour, day, week etc
