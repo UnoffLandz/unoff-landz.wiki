@@ -144,7 +144,7 @@
 |28
 |[Uint8] 
 |character type
-| 
+| human=1 (name in white), npc=2 (name in blue), computer controlled human=3 (name in white), pk-able human=4 (name in red), pk-able computer controlled=5 (name in red)
 |-
 
 |29
