@@ -153,25 +153,25 @@
 |character and guild name are separated by an ascii 32 (space) and string is terminated by ascii 0 (NULL) 
 |-
 
-|30+character/guild name offset
+|30+character/guild name length
 |[byte]
 |unknown 
 |use value 0
 |-
 
-|+2
+|31+character/guild name length
 |[byte] 
 |unknown 
 |use value 64
 |-
 
-|+3
+|32+character/guild name length
 |[byte] 
 |unknown 
 |use value 255
 |-
 
-|
+|33+character /guild name length
 |[byte] 
 |unknown
 |use value 64
