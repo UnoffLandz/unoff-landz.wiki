@@ -5,7 +5,7 @@
 ! scope="col"| Description
 ! scope="col"| Status
 |-
-|colspan="3" | test
+|colspan="3" | **test**
 |-
 | bug
 | new items in bag are being put at slot 9 rather than slot 0
