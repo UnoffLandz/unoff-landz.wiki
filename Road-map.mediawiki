@@ -6,6 +6,7 @@
 ! scope="col"| Status
 |-
 |colspan="3" | CURRENT
+
 |-
 | Bug
 | new items in bag are being put at slot 9 rather than slot 0
@@ -64,14 +65,24 @@
 |-
 | Bags
 | code hook to enable timed curse event on bag
-|
+| feature consideration
+
 |-
+|colspan="3" | LEVELLING/PICK POINT ACCRUAL
+
+|-
+| levels
+| implement levels matrix for each skill
+| phase 2
+
+|-
+| levels
+| implement pick points on levelling
+| phase 2
 {|
 
-* 
--------------LEVELS--------------------------------------------------------
-* implement harvesting levels
-* implement pick points on levelling
+
+
 
  -------------NPC's----------------------------------------------------------
 * a) implement char sto NPC 
