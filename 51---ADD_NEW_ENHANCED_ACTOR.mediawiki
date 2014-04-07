@@ -2,6 +2,8 @@ Server To Client Message
 
 
 {| class="wikitable" 
+|Purpose | colspan="3" | sends to client
+
 |-
 ! scope="col"| Offset
 ! scope="col"| Data Type
