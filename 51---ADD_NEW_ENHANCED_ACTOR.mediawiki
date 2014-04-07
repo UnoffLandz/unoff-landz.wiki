@@ -1,6 +1,6 @@
 {| class="wikitable" 
 
-!colspan="5"|Server To Client Message
+Server To Client Message
 
 |-
 ! scope="col"| Offset
