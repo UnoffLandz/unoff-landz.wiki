@@ -1,7 +1,7 @@
-{| class="wikitable" 
-
 Server To Client Message
 
+
+{| class="wikitable" 
 |-
 ! scope="col"| Offset
 ! scope="col"| Data Type
