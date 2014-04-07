@@ -31,6 +31,7 @@ idea - race attributes
     max age
     damage resistance 
     disease resistance
+
 ---------------------------------------------------------------------------------------
 idea - stamps letters and parcels
 
