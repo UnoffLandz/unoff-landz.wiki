@@ -1,9 +1,10 @@
 Server To Client Message
 
-
 {| class="wikitable" 
 |Purpose || colspan="3" | sends to client
+|}
 
+{| class="wikitable" 
 |-
 ! scope="col"| Offset
 ! scope="col"| Data Type
