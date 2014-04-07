@@ -1,5 +1,26 @@
+
+{| class="wikitable" 
+! |Class || colspan="3" | server to client
+! |Purpose || colspan="3" | sends the actor to the client
+|}
+
+{| class="wikitable" 
+|-
+! scope="col"| Type
+! scope="col"| Description
+! scope="col"| Status
+|-
+
+| bug
+| new items in bag are being put at slot 9 rather than slot 0
+| current
+|-
+{|
+
+
+
 --------------CURRENT-----------------------------------------------------
-* new items in bag are being put at slot 9 rather than slot 0
+*
 * add proximity test to bag poof function in protocol.c
 * bag poof time needs to be #define
 * when creating bag, if there's an existing bag at that location then reuse
