@@ -5,6 +5,7 @@ idea - individual harv nodes have parameters. Example format :
     1             1           1:100
     2             1.1         1:50
     3             0.9         1:10
+
 ---------------------------------------------------------------------------------------
 idea - stealth - the ability to get close to another char (or creature) without being seen
 
@@ -15,6 +16,7 @@ idea - stealth - the ability to get close to another char (or creature) without 
     affected by speed of approach to target
     magic spells can temporarily increase stealth
     Different races have different stealth levels
+
 ---------------------------------------------------------------------------------------
 idea - race attributes
 
