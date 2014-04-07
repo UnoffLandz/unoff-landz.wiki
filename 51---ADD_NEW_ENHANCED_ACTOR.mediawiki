@@ -182,7 +182,7 @@
 
 {| class="wikitable" 
 
-| void add_new_enhanced_actor_packet(int connection, unsigned char *packet, int *packet_length){
+|| void add_new_enhanced_actor_packet(int connection, unsigned char *packet, int *packet_length){
 
     int i=0,j=0;
     int data_length=0;
