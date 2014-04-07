@@ -1,4 +1,4 @@
-* --------------CURRENT-----------------------------------------------------
+--------------CURRENT-----------------------------------------------------
 * a) new items in bag are being put at slot 9 rather than slot 0
 * b) add proximity test to bag poof function in protocol.c
 * c) bag poof time needs to be #define
@@ -14,11 +14,11 @@
 * m) device that spawns mobs when bag is opened
 * n) bags that explode after a set time or which spawn mobs
 
-* -------------LEVELS--------------------------------------------------------
+-------------LEVELS--------------------------------------------------------
 * a) implement harvesting levels
 * b) implement pick points on levelling
 
-* -------------NPC's----------------------------------------------------------
+ -------------NPC's----------------------------------------------------------
 * a) implement char sto NPC 
 * b) implement wraith NPC
 * c) implement shop NPC
@@ -26,7 +26,7 @@
 * e) need element in character table and character array for unspent pick points
 * f) need db function to update physique and other attr when pp's are allocated at wraith
 
-* --------------eating ---------------------------------------------------------
+ --------------eating ---------------------------------------------------------
 * a) implement eating
 * b) implement eating cooldown
 * c) implement food level consumption timer
