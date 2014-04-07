@@ -298,5 +298,6 @@
 |SS
 |client struct array should not use the sock as the array element as the server may create socks above the max_client value.
 | phase x
+|-
 
 {|
