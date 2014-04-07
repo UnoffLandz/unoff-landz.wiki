@@ -438,5 +438,40 @@ idea: schools
      9) Once you've passed the class and gained the knowledge, the book poofs. In the meantime you can sell 
      it or give it away like any other item.
 
+idea - bags
 
+      Have also started to implement bags. At present they can be created and they poof automatically but, 
+      they don't do much else just yet. However, the code infrastructure has been designed to support a few 
+      unusual features. Firstly, poof time isn't fixed but can be modified through an attribute; secondly, 
+      bags will have rather differently than in EL/OL in that a range of magic properties can be attached 
+      to them ie :
 
+      a) bags can be protected by the owner placing a curse on them. If someone other than the owner then   
+      attempts to open the bag (depending on the spell used) a penance is then placed on the opener.
+
+      b ) bags can be used offensively so that, when they poof, a number of mobs are summoned.
+
+idea - magic
+
+      Curses and penances will be part of a magic system that will be radically different from the el/ol 
+      model. The range of spells available will allow a mage to do things like :
+
+      a) temporarily change someones appearance
+      b ) temporarily make then deaf/blind
+      c) temporary subtle (and some less subtle) changes how they speak
+      d) temporary change their levels/attributes/perks
+      e) temporarily paralyse a char, creature or mob from a distance
+      f) activate other players curse bags
+      g) force another player to undertake a particular quest
+      h) temporary invisibility
+      i) temporarily stop a player using certain tools or weapons
+      j) affect what food a char can eat/ make certain food poisonous
+      k) give a player a disease/cure a disease
+      l) make certain animals attack them
+
+      Unlike the EL/OL system, magic will be dangerous stuff so wielding it can be unpredictable and have 
+      unforeseen consequences (particularly for amateurs). Spells themselves will also work differently. 
+      Rather than having fixed recipes, the required ingredients/actions will depend on a variety of 
+      factors including the particular char build; place; time of day and season. The objective is to make 
+      magic so insanely powerful that ppl will want to master it but, so insanely complex that it will take 
+      a significant amount of real world intelligence and knowledge will do so.
