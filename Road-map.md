@@ -1,22 +1,22 @@
 --------------CURRENT-----------------------------------------------------
-* a) new items in bag are being put at slot 9 rather than slot 0
-* b) add proximity test to bag poof function in protocol.c
-* c) bag poof time needs to be #define
-* d) when creating bag, if there's an existing bag at that location then reuse
-* e) put contents in bag
-* f) bag examine
-* g) bag pick up
-* h) broadcast bags
-* i) use GET_BAGS_LIST protocol to send existing bags to client when char logs on
-* j) should some races have longer bag poofs ?
-* k) device that kills char opening the bag
-* l) device that curses char opening the bag
-* m) device that spawns mobs when bag is opened
-* n) bags that explode after a set time or which spawn mobs
+* new items in bag are being put at slot 9 rather than slot 0
+* add proximity test to bag poof function in protocol.c
+* bag poof time needs to be #define
+* when creating bag, if there's an existing bag at that location then reuse
+* put contents in bag
+* bag examine
+* bag pick up
+* broadcast bags
+* use GET_BAGS_LIST protocol to send existing bags to client when char logs on
+* should some races have longer bag poofs ?
+* device that kills char opening the bag
+* device that curses char opening the bag
+* device that spawns mobs when bag is opened
+* bags that explode after a set time or which spawn mobs
 
 -------------LEVELS--------------------------------------------------------
-* a) implement harvesting levels
-* b) implement pick points on levelling
+* implement harvesting levels
+* implement pick points on levelling
 
  -------------NPC's----------------------------------------------------------
 * a) implement char sto NPC 
