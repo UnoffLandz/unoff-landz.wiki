@@ -199,7 +199,7 @@
 
 |-
 |time
-| send gameday, month, year message at login
+|send gameday, month, year message at login
 |phase 6
 
 |-
@@ -246,13 +246,13 @@
 
 |-
 |SS
-| in login function, where map can't be found, just remove client rather than stop server
-| phase X
+|in login function, where map can't be found, just remove client rather than stop server
+|phase X
 
 |-
 |SS
 |implement turn left/right
-| phase X
+|phase X
 
 |-
 |SS
@@ -281,8 +281,8 @@
 
 |-
 |SS
-| do we need chan_id element in channel struct. surely we can use the array element number ?
-| phase x
+|do we need chan_id element in channel struct. surely we can use the array element number ?
+|phase x
 
 |-
 |SS
@@ -297,7 +297,7 @@
 |-
 |SS
 |client struct array should not use the sock as the array element as the server may create socks above the max_client value.
-| phase x
+|phase x
 |-
 
 {|
