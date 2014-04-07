@@ -4,7 +4,7 @@
 ! scope="col"| Type
 ! scope="col"| Description
 ! scope="col"| Status
-|
+|-
 |colspan="3" | test
 |-
 | bug
