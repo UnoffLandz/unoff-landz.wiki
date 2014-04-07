@@ -1,8 +1,7 @@
 
-
 {| class="wikitable" 
-|!Class || colspan="3" | server to client
-|!Purpose || colspan="3" | sends the actor to the client
+! |Class || colspan="3" | server to client
+! |Purpose || colspan="3" | sends the actor to the client
 |}
 
 {| class="wikitable" 
