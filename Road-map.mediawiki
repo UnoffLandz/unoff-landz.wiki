@@ -79,32 +79,97 @@
 | levels
 | implement pick points on levelling
 | phase 2
+
+|-
+|colspan="3" | NPC's
+
+|-
+|NPC's
+|implement char sto NPC 
+|phase 3
+
+|-
+|NPC's
+|implement wraith NPC
+|phase 3
+
+|-
+|NPC's
+|implement shop NPC
+|phase 3
+
+|-
+|NPC's
+|implement sto tickets purchases via shop NPC
+|phase 3
+
+|-
+|NPC's
+|need element in character table and character array for unspent pick points
+|phase 3
+
+|-
+|NPC's
+|need db function to update physique and other attr when pp's are allocated at wraith
+|phase 3
+
+|-
+|colspan="3" | EATING
+
+|-
+|Eating
+|implement eating
+|phase 4
+
+|-
+|Eating
+|implement eating cooldown
+|phase 4
+
+|-
+|Eating
+|implement food level consumption timer
+|phase 4
+
+|-
+|colspan="3" | HEALTH
+
+|-
+|health
+|implement char health
+|phase 5
+
+|-
+|health
+|implement death
+|phase 5
+
+|-
+|health
+|underworld
+|phase 5
+
+|-
+|health
+|record death count in char struct and db
+|phase 5
+
+|-
+|health
+|link death count to char lifetime
+|phase 5
+
+|-
+|health
+|include number of deaths in #details
+|phase 5
+
+|-
+|health
+|implement death bags
+|phase 5
+
 {|
-
-
-
-
- -------------NPC's----------------------------------------------------------
-* a) implement char sto NPC 
-* b) implement wraith NPC
-* c) implement shop NPC
-* d) implement sto tickets purchases via shop NPC
-* e) need element in character table and character array for unspent pick points
-* f) need db function to update physique and other attr when pp's are allocated at wraith
-
- --------------eating ---------------------------------------------------------
-* a) implement eating
-* b) implement eating cooldown
-* c) implement food level consumption timer
-
-* ---------------health--------------------------------------------------------------[]
-* a) implement char health
-* b) implement death
-* c) underworld
-* d) record death count in char struct and db
-* e) link death count to char lifetime
-* f) include number of deaths in #details
-* g) implement death bags
 
 * ------TIME ---------------------------------------------------
 * a) establish server gametime of day,
