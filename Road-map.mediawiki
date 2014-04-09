@@ -10,16 +10,21 @@
 |-
 | Bug
 | new items in bag are being put at slot 9 rather than slot 0
-| current
+| fixed 10/4
+
+|-
+| Bug
+| Dropping the content of the inventory sets remaining amount to 255
+| fixed 10/4
 
 |-
 | Bags
 | add proximity test to bag poof function in protocol.c
-| current
+| done 10/4
 
 |-
 | Bags
-| bag poof time needs to be #define
+| bag poof time needs to be defined individually for each race and linked to an an attribute (previously - bag poof time needs to be #define).  
 | current
 
 |-
