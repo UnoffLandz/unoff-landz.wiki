@@ -19,11 +19,6 @@
 
 |-
 | Bags
-| add proximity test to bag poof function in protocol.c
-| done 10/4
-
-|-
-| Bags
 | bag poof time needs to be #define
 | dropped 10/4
 
