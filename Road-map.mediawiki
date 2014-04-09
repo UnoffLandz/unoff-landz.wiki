@@ -24,8 +24,13 @@
 
 |-
 | Bags
-| bag poof time needs to be defined individually for each race and linked to an an attribute (previously - bag poof time needs to be #define).  
-| current
+| bag poof time needs to be #define
+| dropped 10/4
+
+|-
+| Bags 
+| bag poof time needs to be defined individually for each race and linked to an an attribute 
+| current 
 
 |-
 | Bags
