@@ -23,17 +23,17 @@
 | dropped 10/4
 
 |-
-| Refactor 
+| Additional 
 | remove struct elements for day visual proximity, night visual proximity and replace with single function that adjusts value for the time of day 
 | done 10/4
 
 |-
-| Refactor
+| Additional
 |adjust get_char_visual_range function to take account of time of day
 |added 10/4
 
 |-
-| Refactor 
+| Additional 
 | remove struct elements for local chat proximity and replace with function 
 | added 10/4
 
