@@ -18,6 +18,11 @@
 | fixed 10/4
 
 |-
+|Bug
+| can't harvest as all items too far away
+| fixed 11/4
+
+|-
 | Bags
 | bag poof time needs to be #define
 | dropped 10/4
@@ -38,6 +43,11 @@
 | added 10/4
 
 |-
+| Additional
+| when harvesting starts, automatically open char inventory window
+| added 11/4
+
+|-
 | Bags
 | when creating bag, if there's an existing bag at that location then reuse
 | done 11/4
@@ -55,7 +65,12 @@
 |-
 | Bags
 | bag open
-| current
+| done 11/4
+
+|-
+|Additional
+|implement GET_NEW_INVENTORY_ITEM to add items to open bag (call after HERE_YOUR_GROUND_ITEMS)
+|added 11/4
 
 |-
 | Bags
