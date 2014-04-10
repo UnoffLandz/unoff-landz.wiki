@@ -1,7 +1,7 @@
 {| class="wikitable" 
 
 |-
-! scope="col", colspan="3" |CURRENT PHASE
+! scope="col"| colspan="3" |CURRENT PHASE
 |-
 ! scope="col"| Project
 ! scope="col"| Description
