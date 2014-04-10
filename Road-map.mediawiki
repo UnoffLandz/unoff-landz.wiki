@@ -59,13 +59,8 @@
 
 |-
 | Bags
-| broadcast bag poof
+| broadcast bag create/poof
 | done 10/4
-
-|-
-|Bags
-|broadcast bag create
-|current
 
 |-
 | Bags
