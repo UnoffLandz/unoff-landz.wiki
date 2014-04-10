@@ -23,9 +23,19 @@
 | dropped 10/4
 
 |-
-| Bags 
-| bag poof time needs to be defined individually for each race and linked to an an attribute 
-| current 
+| Refactor 
+| remove struct elements for day visual proximity, night visual proximity and replace with single function that adjusts value for the time of day 
+| done 10/4
+
+|-
+| Refactor
+|adjust get_char_visual_range function to take account of time of day
+|current
+
+|-
+| Refactor 
+| remove struct elements for local chat proximity and replace with function 
+| current
 
 |-
 | Bags
