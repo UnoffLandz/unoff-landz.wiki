@@ -2,7 +2,7 @@
 
 |-
 | colspan="3" 
-! scope="col" CURRENT PHASE
+! scope="col" | CURRENT PHASE
 |-
 ! scope="col"| Project
 ! scope="col"| Description
