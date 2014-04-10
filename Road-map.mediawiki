@@ -2,12 +2,11 @@
 
 |-
 | colspan="3" | <b>CURRENT PHASE</b>
+
 |-
 ! scope="col"| Project
 ! scope="col"| Description
 ! scope="col"| Status
-|-
-|colspan="3" | CURRENT PHASE(1)
 
 |-
 | Bug
