@@ -1,7 +1,7 @@
 {| class="wikitable" 
 
 |-
-| colspan="3" | <b> <center> CURRENT PHASE </center> </b>
+| colspan="3" | <b>CURRENT PHASE</b>
 
 |-
 ! scope="col"| Project
