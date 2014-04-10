@@ -30,12 +30,12 @@
 |-
 | Refactor
 |adjust get_char_visual_range function to take account of time of day
-|current
+|added 10/4
 
 |-
 | Refactor 
 | remove struct elements for local chat proximity and replace with function 
-| current
+| added 10/4
 
 |-
 | Bags
