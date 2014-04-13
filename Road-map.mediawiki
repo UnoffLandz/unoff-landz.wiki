@@ -95,6 +95,16 @@
 
 |-
 | Bags
+| drop all
+|<b> added 13/4</b>
+
+|-
+|Bags
+|pick up all
+|<b> added 13/4</b>
+
+|-
+| Bags
 | broadcast bag create/poof
 | done 10/4
 
