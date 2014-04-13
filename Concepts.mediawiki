@@ -1,10 +1,7 @@
 <b>idea - parameters for individual harvest nodes</b>
 
-    Map           Interval    Harm
-    object_id     Multiplier  Event 
-    1             1           1:100 
-    2             1.1         1:50 
-    3             0.9         1:10 
+#interval multiplier (some nodes harvest faster/slower)
+#harm chance - some nodes have a higher/lower chance of harm event
 
 <b>idea - stealth - the ability to get close to another char or creature without being seen</b>
 
@@ -14,7 +11,7 @@
 #affected by terrain
 #affected by speed of approach to target
 #magic spells can temporarily increase stealth
-#Different races have different stealth levels
+#different races have different stealth levels
 
 <b>idea - race attributes</b>
 
@@ -31,7 +28,6 @@
 #max age
 #damage resistance 
 #disease resistance
-
 
 <b>idea - stamps letters and parcels</b>
 
@@ -69,7 +65,7 @@
 ** Offenses subject to exclusion for month x total number of exclusions
 
 *Pro - Excluded players can see but can't comment
-**Offenses subject to exclusion for week x total number of exclusions
+**Offences subject to exclusion for week x total number of exclusions
 
 *Troll - Only excluded players plus previous inmates can see and comment
 **excluded players charged 100gc per day
@@ -91,7 +87,7 @@
 **reduced mix speed
 **reduced att/def/mix levels
 **mumbling - local text is jumbled or reversed
-**terets - spontaneous and embarrasing local text
+**tourettes - spontaneous and embarrassing local text
 **wandering - char wanders on paths
 **trancing - char randomly sits and stays sitting for fixed period
 
@@ -119,26 +115,33 @@
 
 idea - foods :
 
-        raw meat    p+1 c+2 e+2 s+2 d-3 r-3 h-1
-        cooked meat p+1 c+3 e+2 s+3 d+0 r+1 h+1
-        vegetables  p+3 c+1 e+2 s+1 d+2 r+1 h+1
-        fruit       p+2 c+1 e+0 s+0 d+3 r+2 h+1
-        ale         p-1 c-1 e+3 s+1 d+0 r+0 h+1
-        mead        p-3 c-2 e+2 s+1 d+0 r+0 h+2
-        wine        p-2 c-2 e+1 s+0 d+0 r+0 h+2
-        honey       p+0 c+0 e+0 s+0 d+1 r+3 h+3
-        blue berries
-        red currants
-        toadstool
-        ogre toes
-        bread
-        grapes
-        pear
-        orange
-        wheat
+*meat
+**raw meat    
+**cooked meat 
+*vegetables  
+**carrots
+**cabbage
+**tomatoe
+**mushrooms
+*fruit
+**pear
+**apple
+**orange
+**blue berries
+**red currants
+**grapes
+*drink       
+**ale         
+**mead        
+**wine
+*other        
+**honey       
+**toadstool
+**ogre toes
+**bread
+**wheat
 
-
-idea - cooking :
+<b>idea - cooking</b>
 
     combined foods enhance skills the same way as potions currently do.
 
