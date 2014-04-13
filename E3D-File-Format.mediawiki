@@ -92,18 +92,18 @@
 |-
 
 |vertex list offset
-|
-|vertex list array (each entry consisting of an array of 4 floats)
+|array
+|each entry in the vertex list consists of an array of 4 floats
 |-
 
 |index offset
-|
-|index list array
+|array
+|each entry in the index list consists of ...
 |-
 
 |material list offset
-|
-|material list array (each entry consisting of float, 128byte string, .......
+|array
+|each entry in the material list consisting of float, 128byte string, .......
 |-
 
 |}
