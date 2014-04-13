@@ -91,7 +91,7 @@
 |reserved 3
 |-
 
-|vertex list offset (68)
+|vertex list offset
 |
 |vertex list array (each entry consisting of an array of 4 floats)
 |-
