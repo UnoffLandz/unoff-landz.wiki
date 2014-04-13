@@ -18,19 +18,19 @@
 
 <b>idea - race attributes</b>
 
-    stealth  
-    day sight
-    night sight 
-    hearing
-    bag poof 
-    walk speed 
-    carry
-    food consumption 
-    heat resistance
-    cold resistance 
-    max age
-    damage resistance 
-    disease resistance
+#stealth  
+#day sight
+#night sight 
+#hearing
+#bag poof 
+#walk speed 
+#carry
+#food consumption 
+#heat resistance
+#cold resistance 
+#max age
+#damage resistance 
+#disease resistance
 
 
 <b>idea - stamps letters and parcels</b>
