@@ -68,6 +68,11 @@
 | bag open
 | done 11/4
 
+|Additional
+|replace character struct with client node struct
+|added 13/4
+|-
+
 |-
 |Additional
 |implement GET_NEW_INVENTORY_ITEM to add items to open bag (call after HERE_YOUR_GROUND_ITEMS)
