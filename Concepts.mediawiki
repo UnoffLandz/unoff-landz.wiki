@@ -6,7 +6,7 @@
     2             1.1         1:50 
     3             0.9         1:10 
 
-idea - stealth - the ability to get close to another char <br> (or creature) without being seen
+<b>idea - stealth - the ability to get close to another char or creature without being seen</b>
 
     affected by clothes worn<br>
     affected by weapon type
