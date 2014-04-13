@@ -35,11 +35,10 @@
 
 
 <b>idea - stamps letters and parcels</b>
-<br>
-message to an offline player is a 'letter'  
-players must buy stamps to send a message(letter) 
-    or parcel to an offline char. letters and parcels 
-    are sent from post offices (a new kind of building)
+
+#message to an offline player is a 'letter'  
+#players must buy stamps to send a message(letter) or parcel(items) to an offline char. 
+#letters and parcels are sent from post offices (a new kind of building)
     stamps can be 1st, 2nd or 3rd class depending on whether 
     items are delivered, same day, 24hrs, 48hrs
         
