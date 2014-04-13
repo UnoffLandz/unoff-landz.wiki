@@ -103,7 +103,14 @@
 
 |material list offset
 |array
-|each entry in the material list consisting of float, 128byte string, .......
+|each entry in the material list consisting of 
+material options [float], 
+materials file name [128byte string]
+minimum x, minimum y, minimum z, [floats]
+maximum x, maximum y, maximum z, [floats]
+index [int],
+count [int],
+
 |-
 
 |}
