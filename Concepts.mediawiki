@@ -8,14 +8,13 @@
 
 <b>idea - stealth - the ability to get close to another char or creature without being seen</b>
 
-    affected by clothes worn<br>
-    affected by weapon type
-    affected by day/night
-    affected by terrain
-    affected by speed of approach to target
-    magic spells can temporarily increase stealth
-    Different races have different stealth levels
-
+#affected by clothes worn
+#affected by weapon type
+#affected by day/night
+#affected by terrain
+#affected by speed of approach to target
+#magic spells can temporarily increase stealth
+#Different races have different stealth levels
 
 <b>idea - race attributes</b>
 
