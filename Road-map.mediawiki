@@ -94,12 +94,12 @@
 | <b>current</b>
 
 |-
-| Bags
+| Additional
 | drop all
 |<b> added 13/4</b>
 
 |-
-|Bags
+|Additional
 |pick up all
 |<b> added 13/4</b>
 
