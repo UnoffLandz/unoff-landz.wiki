@@ -1,6 +1,6 @@
 <b>idea - parameters for individual harvest nodes</b>
 
-    Map           Interval    Harm 
+    Map           Interval    Harm<br> 
     object_id     Multiplier  Event 
     1             1           1:100 
     2             1.1         1:50 
