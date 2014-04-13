@@ -47,8 +47,7 @@
 
 #to start a channel, player must buy a license from NPC.
 #license starts at 1000gc and doubles each time a licence is sold
-#license object is held in sto so can be sold/given to another player. However name and chan options 
-        can't be changed once set. 
+#license object is held in sto so can be sold/given to another player. However chan parameters can't be changed once set. 
 #When player activates channel, they are charged a varying amount per day depending on the type of channel
 
         types of channel - publicly advertised (text)- free view and comment
