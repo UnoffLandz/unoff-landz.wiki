@@ -50,21 +50,22 @@
 #license object is held in sto so can be sold/given to another player. However chan parameters can't be changed once set. 
 #When player activates channel, they are charged a varying amount per day depending on the type of channel
 
-*types of channel -<br>
-** publicly advertised (text)- free view and comment
-                           publicly advertised (text)- charged view and comment
-                           private  invite only(text)
+#types of channel :
+**publicly advertised (text)- free view and comment
+**publicly advertised (text)- charged view and comment
+**private  invite only(text)
 
-        channel options - auto advertising
-                          auto kick on word list
-                          auto info on query
-                          shit list
+#channel options :
+**auto advertising
+**auto kick on word list
+**auto info on query
+**shit list
+**mod list
 
+<b>idea - 3 perm chans </b>
 
-idea - 3 perm chans :
-
-        Nub - Excluded can't see or comment
-              Offenses subject to exclusion for month x total number of exclusions
+* Nub - Excluded can't see or comment <br>
+        Offenses subject to exclusion for month x total number of exclusions
 
         Pro - Excluded players can see but can't comment
               Offenses subject to exclusion for week x total number of exclusions
