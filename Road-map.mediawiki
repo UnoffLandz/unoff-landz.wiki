@@ -60,7 +60,7 @@
 
 |-
 |Additional
-|make function get_used_inventory_slot pass the value of the slot and return FOUND /NOT_FOUND so as it matches operation of get_used_bag_slot
+|make function get_used_inventory_slot/get_unused_inventory_slot the value of the slot and return FOUND /NOT_FOUND so as it matches operation of get_used_bag_slot
 | added 11/4
 
 |-
