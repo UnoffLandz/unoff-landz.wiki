@@ -41,7 +41,7 @@
 |-
 | Additional 
 | remove struct elements for local chat proximity and max emu and replace with functions 
-| added 10/4
+| done 13/4
 
 |-
 | Additional
