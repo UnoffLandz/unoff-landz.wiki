@@ -1,6 +1,6 @@
 Welcome to the unoff-landz wiki!
 
-**Development Road map**
+**Development**
 * [Road Map](https://github.com/UnoffLandz/unoff-landz/wiki/Road-map)
 
 
