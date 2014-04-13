@@ -46,7 +46,7 @@
 |-
 | Additional
 | when harvesting starts, automatically open char inventory window
-| added 11/4
+| dropped (it doesn't happen in el/ol)
 
 |-
 | Bags
