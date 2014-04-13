@@ -68,20 +68,20 @@
 | bag open
 | done 11/4
 
+|-
 |Additional
 |replace character struct with client node struct
-|added 13/4
-|-
+|<b>added 13/4</b>
 
 |-
 |Additional
 |implement GET_NEW_INVENTORY_ITEM to add items to open bag (call after HERE_YOUR_GROUND_ITEMS)
-|added 11/4
+|<b>added 11/4</b>
 
 |-
 | Bags
 | bag pick up
-| current
+| <b>current</b>
 
 |-
 | Bags
@@ -91,22 +91,22 @@
 |-
 | Bags
 | use GET_BAGS_LIST protocol to send existing bags to client when char logs on
-| current
+| <b>current</b>
 
 |-
 | Bags
 | code hooks to allow different bag poofs for each race
-| feature consideration
+| <b>feature consideration</b>
 
 |-
 | Bags
 | code hook to allow curse event on opening the bag
-| feature consideration
+| <b>feature consideration</b>
 
 |-
 | Bags
 | code hook to enable timed curse event on bag
-| feature consideration
+| <b>feature consideration</b>
 |}
 
 
