@@ -71,12 +71,22 @@
 |-
 |Additional
 |replace character struct with client node struct
-|<b>added 13/4</b>
+|done 13/4
+
+|-
+|Additional
+|implement HERE_YOUR_GROUND_ITEMS so as items can be seen in the bag
+|done 13/4
 
 |-
 |Additional
 |implement GET_NEW_INVENTORY_ITEM to add items to open bag (call after HERE_YOUR_GROUND_ITEMS)
 |<b>added 11/4</b>
+
+|-
+|Additional
+|move items from bag to char inventory
+|<b>added 13/4<b>
 
 |-
 | Bags
