@@ -17,7 +17,7 @@
     Different races have different stealth levels
 
 
-idea - race attributes
+<b>idea - race attributes</b>
 
     stealth  
     day sight
@@ -34,9 +34,10 @@ idea - race attributes
     disease resistance
 
 
-idea - stamps letters and parcels
-
-    players must buy stamps to send a message(letter) 
+<b>idea - stamps letters and parcels</b>
+<br>
+message to an offline player is a 'letter'  
+players must buy stamps to send a message(letter) 
     or parcel to an offline char. letters and parcels 
     are sent from post offices (a new kind of building)
     stamps can be 1st, 2nd or 3rd class depending on whether 
