@@ -64,15 +64,16 @@
 
 <b>idea - 3 perm chans </b>
 
-* Nub - Excluded can't see or comment <br>
-        Offenses subject to exclusion for month x total number of exclusions
+* Nub :
+** Excluded can't see or comment <br>
+** Offenses subject to exclusion for month x total number of exclusions
 
-        Pro - Excluded players can see but can't comment
-              Offenses subject to exclusion for week x total number of exclusions
+*Pro - Excluded players can see but can't comment
+**Offenses subject to exclusion for week x total number of exclusions
 
-        Troll - Only excluded players plus previous inmates can see and comment
-                excluded players charged 100gc per day
-                previous inmates charged 100gc per visit
+*Troll - Only excluded players plus previous inmates can see and comment
+**excluded players charged 100gc per day
+**previous inmates charged 100gc per visit
 
 
 idea - diseases :
