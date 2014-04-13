@@ -1,9 +1,12 @@
-<b>Map           Interval    Harm
-    object_id     Multiplier  Event</b>
+<code>
+<b>idea - parameters for individual harvest nodes</b>
+
+    Map           Interval    Harm
+    object_id     Multiplier  Event
     1             1           1:100
     2             1.1         1:50
     3             0.9         1:10
-
+</code>
 
 idea - stealth - the ability to get close to another char (or creature) without being seen
 
