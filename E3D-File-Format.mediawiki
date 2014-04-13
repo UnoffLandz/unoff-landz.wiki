@@ -1,3 +1,118 @@
+{| class="wikitable" 
+
+|-
+! scope="col"| Offset
+! scope="col"| Data Type
+! scope="col"| Description
+|-
+
+|0
+|4x Uint8
+|file identification code 'e3dx'
+|-
+
+|4
+|4x Uint8
+|file format version '1100'
+|-
+
+|8
+|16x Uint8
+|md5 hash
+|-
+
+|24
+|Uint32
+|header size '28'
+|-
+
+|28
+|Uint32
+|vertex count
+|-
+
+|32
+|Uint32
+|vertex size
+|-
+
+|36
+|Uint32
+|vertex list offset '68'
+|-
+
+|40
+|Uint32
+|index count
+|-
+
+|44
+|Uint32
+|index size
+|-
+
+|48
+|Uint32
+|index list offset
+|-
+
+|52
+|Uint32
+|material count
+|-
+
+|56
+|Uint32
+|material size
+|-
+
+|60
+|Uint32
+|material list offset
+|-
+
+|61
+|Uint8
+|vertex options
+|-
+
+|62
+|Uint8
+|vertex format
+|-
+
+|63
+|Uint8
+|reserved 2
+|-
+
+|64
+|Uint8
+|reserved 3
+|-
+
+|vertex list offset 
+|
+|vertex list array
+|-
+
+|index offset
+|
+|index list array
+|-
+
+|material list offset
+|
+|-
+
+|}
+
+
+
+
+
+
+
 File Format E3D
 Magic NUMBER: e3dx
 Describe Version : 1.0.0.0
