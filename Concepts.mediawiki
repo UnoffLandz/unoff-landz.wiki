@@ -50,12 +50,12 @@
 #license object is held in sto so can be sold/given to another player. However chan parameters can't be changed once set. 
 #When player activates channel, they are charged a varying amount per day depending on the type of channel
 
-#types of channel :
+*types of channel :
 **publicly advertised (text)- free view and comment
 **publicly advertised (text)- charged view and comment
 **private  invite only(text)
 
-#channel options :
+*channel options :
 **auto advertising
 **auto kick on word list
 **auto info on query
@@ -75,42 +75,38 @@
 **excluded players charged 100gc per day
 **previous inmates charged 100gc per visit
 
+<b>idea - diseases </b>
 
-idea - diseases :
+*Effects (individually or in combination :
+**deafness - proximity is reduced for local messages
+**reduced carry -
+**night sight - proximity to see chars and creatures
+**day sight -
+**reduced walk speed -
+**reduced walk distance (before slows down)
+**reduced tolerance to cold - requires warmer clothes
+**reduced ability to turn food into energy
+**ability to metabolise certain foods
+**increased consumption of energy
+**reduced mix speed
+**reduced att/def/mix levels
+**mumbling - local text is jumbled or reversed
+**terets - spontaneous and embarrasing local text
+**wandering - char wanders on paths
+**trancing - char randomly sits and stays sitting for fixed period
 
-        Effects (individually or in combination :
+*caught by :
+**insufficient clothing
+**insufficient food
+**wrong kind of food
+**certain diseases attached to handling certain plants
+**cold weather
+**wrong type of environment (swamps)
+**bitten by wrong kind of creature (snake/rats)
 
-        a) deafness - proximity is reduced for local messages
-        b) reduced carry -
-        c) night sight - proximity to see chars and creatures
-           day sight -
-        d) reduced walk speed -
-        e) reduced walk distance (before slows down)
-        e) reduced tolerance to cold - requires warmer clothes
-        f) reduced ability to turn food into energy
-        g) ability to metabolise certain foods
-        h) increased consumption of energy
-        i) reduced mix speed
-        j) reduced att/def/mix levels
-        k) mumbling - local text is jumbled or reversed
-        l) turrets - spontaneous and embarrasing local text
-        m) wandering - char wanders on paths
-        n) trancing - char randomly sits and stays sitting for fixed period
+*cured by potions 
 
-        caught by :
-
-        a) insufficient clothing
-        b) insufficient food
-        c) wrong kind of food
-        d) certain diseases attached to handling certain plants
-        e) time of year
-        f) wrong type of environment (swamps)
-        g) bitten by wrong kind of creature (snake/rats)
-
-        cured by potions :
-
-
-idea - energies :
+<b>idea - energies </b>
 
         perception -ability to see/hear
         concentration - ability to mix
