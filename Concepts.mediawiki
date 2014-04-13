@@ -50,7 +50,8 @@
 #license object is held in sto so can be sold/given to another player. However chan parameters can't be changed once set. 
 #When player activates channel, they are charged a varying amount per day depending on the type of channel
 
-*types of channel - * publicly advertised (text)- free view and comment
+*types of channel -<br>
+** publicly advertised (text)- free view and comment
                            publicly advertised (text)- charged view and comment
                            private  invite only(text)
 
