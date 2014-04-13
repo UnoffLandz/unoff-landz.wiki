@@ -81,7 +81,7 @@
 |-
 |Additional
 |implement GET_NEW_INVENTORY_ITEM to add items to open bag (call after HERE_YOUR_GROUND_ITEMS)
-|<b>added 11/4</b>
+|done 13/4
 
 |-
 |Additional
