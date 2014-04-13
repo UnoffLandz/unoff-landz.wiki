@@ -1,12 +1,12 @@
 <b>idea - parameters for individual harvest nodes</b>
 
-    Map           Interval    Harm <br>
-    object_id     Multiplier  Event <br>
-    1             1           1:100 <br>
-    2             1.1         1:50 <br>
-    3             0.9         1:10 <br>
+    Map           Interval    Harm 
+    object_id     Multiplier  Event 
+    1             1           1:100 
+    2             1.1         1:50 
+    3             0.9         1:10 
 
-idea - stealth - the ability to get close to another char (or creature) without being seen
+idea - stealth - the ability to get close to another char <br> (or creature) without being seen
 
     affected by clothes worn
     affected by weapon type
