@@ -2,7 +2,7 @@ Welcome to the unoff-landz wiki!
 
 **Development**
 * [Road Map](https://github.com/UnoffLandz/unoff-landz/wiki/Road-map)
-
+* [Concepts](https://github.com/UnoffLandz/unoff-landz/wiki/Concepts)
 
 **Server to Client Protocol**
 * [7 SIT_DOWN](https://github.com/UnoffLandz/unoff-landz/wiki/7-SIT_DOWN)
