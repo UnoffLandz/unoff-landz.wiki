@@ -36,7 +36,7 @@
 |-
 | Additional
 |adjust get_char_visual_range function to take account of time of day
-|added 10/4
+|transferred to time project 13/4
 
 |-
 | Additional 
@@ -257,6 +257,11 @@
 |time
 |implement seasonal harving effect
 |phase 6
+
+|-
+|Additional
+|adjust get_char_visual_range function to take account of time of day
+|swapped from bags project 13/4
 
 |-
 |colspan="3" | TOOLS
