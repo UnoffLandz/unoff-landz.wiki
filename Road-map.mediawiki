@@ -86,7 +86,7 @@
 |-
 |Additional
 |move items from bag to char inventory
-|<b>added 13/4<b>
+|<b>added 13/4</b>
 
 |-
 | Bags
