@@ -30,7 +30,7 @@
 
 |-
 | Additional 
-| remove struct elements for day visual proximity, night visual proximity, and replace with single function that adjusts value for the time of day 
+| remove struct elements for <br> day visual proximity, night visual proximity, and replace with single function that adjusts value for the time of day 
 | done 10/4
 
 |-
