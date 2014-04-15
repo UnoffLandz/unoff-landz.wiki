@@ -99,11 +99,6 @@
 |<b> added 13/4</b>
 
 |-
-|Additional
-|pick up all
-|<b> added 13/4</b>
-
-|-
 | Bags
 | broadcast bag create/poof
 | done 10/4
