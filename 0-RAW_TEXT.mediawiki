@@ -36,25 +36,25 @@
 |}
 <br>
 void raw_text_packet(int chan_type, char *text, unsigned char *packet, int *packet_length){
-
+<br>
     int i=0,j=0;
     int data_length=0;
-
+<br>
     packet[i++]=0;             // protocol
     packet[i++]=0;             // dummy the lsb (we'll put the proper value in later
     packet[i++]=0;             // dummy the msb (we'll put the proper value in later
     packet[i++]=chan_type;     // channel
-
+<br>
     for(j=0; j<(int)strlen(text); j++){
         packet[i++]=text[j];
     }
-
+<br>
     *packet_length=i;
-
+<br>
     // now we know the packet length we can calculate the data length by subtracting 2
     data_length=i-2;
-
+<br>
     // now we know our data length we can will in the proper values for our lsb/msb
     packet[1]=data_length % 256;
     packet[2]=data_length / 256;
-}</p>
+}
