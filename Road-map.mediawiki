@@ -122,6 +122,11 @@
 | Bags
 | code hook to enable timed curse event on bag
 | <b>feature consideration</b>
+
+|-
+|Bags
+|save bag data in database so as data can be maintained if server fails and to enable sql of items
+|<b>feature consideration</b>
 |}
 
 
