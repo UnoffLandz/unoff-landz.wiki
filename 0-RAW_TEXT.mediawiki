@@ -35,7 +35,7 @@
 |Null terminated string
 |}
 <br>
-
+<syntaxhighlight lang="php">
 void raw_text_packet(int chan_type, char *text, unsigned char *packet, int *packet_length){
 
     int i=0,j=0;
@@ -58,4 +58,4 @@ void raw_text_packet(int chan_type, char *text, unsigned char *packet, int *pack
     // now we know our data length we can will in the proper values for our lsb/msb
     packet[1]=data_length % 256;
     packet[2]=data_length / 256;
-}
+}</syntaxhighlight>
