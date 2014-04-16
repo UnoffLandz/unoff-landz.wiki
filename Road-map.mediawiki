@@ -96,7 +96,7 @@
 |-
 | Additional
 | drop all
-|<b> added 13/4</b>
+|done 16/4
 
 |-
 | Bags
