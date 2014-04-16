@@ -36,7 +36,7 @@
 |}
 <br>
 {| class="wikitable" 
-
+|-
 <syntaxhighlight lang="c">
 
 void raw_text_packet(int chan_type, char *text, unsigned char *packet, int *packet_length){
