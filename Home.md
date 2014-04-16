@@ -8,6 +8,7 @@ Welcome to the unoff-landz wiki!
 * [0 RAW_TEXT](https://github.com/UnoffLandz/unoff-landz/wiki/0-RAW_TEXT)
 * [7 SIT_DOWN](https://github.com/UnoffLandz/unoff-landz/wiki/7-SIT_DOWN)
 * [19 HERE_YOUR_INVENTORY](https://github.com/UnoffLandz/unoff-landz/wiki/19-HERE_YOUR_INVENTORY)
+* [28 GET_NAG_LIST](https://github.com/UnoffLandz/unoff-landz/wiki/28-GET_BAGS_LIST)
 * [51 ADD_NEW_ENHANCED_ACTOR](https://github.com/UnoffLandz/unoff-landz/wiki/51---ADD_NEW_ENHANCED_ACTOR)
 
 **File Formats**
