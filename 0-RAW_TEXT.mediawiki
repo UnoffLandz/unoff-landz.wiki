@@ -35,6 +35,7 @@
 |Null terminated string
 |}
 <br>
+{|
 void raw_text_packet(int chan_type, char *text, unsigned char *packet, int *packet_length){
 
     int i=0,j=0;
@@ -58,3 +59,4 @@ void raw_text_packet(int chan_type, char *text, unsigned char *packet, int *pack
     packet[1]=data_length % 256;
     packet[2]=data_length / 256;
 }
+|}
