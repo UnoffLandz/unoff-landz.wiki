@@ -30,7 +30,7 @@
 |-
 
 |4
-|[char array]
+|[array]
 |message 
 |Null terminated string
 |}
