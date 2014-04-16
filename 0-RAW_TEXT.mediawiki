@@ -26,11 +26,11 @@
 |3
 |[Uint8]
 |channel
-|
 |-
 
 |4
 |[char array]
 |Null terminated string 
 |-
+
 |}
