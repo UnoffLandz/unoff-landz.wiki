@@ -85,13 +85,13 @@
 
 |-
 |Additional
-|move items from bag to char inventory
+|move items individually from bag to char inventory
 |done 15/4
 
 |-
 | Bags
-| bag pick up
-| <b>current</b>
+| bag pick up all
+| done 15/4
 
 |-
 | Additional
@@ -123,8 +123,6 @@
 | code hook to enable timed curse event on bag
 | <b>feature consideration</b>
 |}
-
-
 
 
 {| class="wikitable" 
