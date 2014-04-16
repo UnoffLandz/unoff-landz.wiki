@@ -14,7 +14,7 @@
 |0
 |[Uint8]
 |Protocol 
-|0
+|
 |-
 
 |1
@@ -26,11 +26,11 @@
 |3
 |[Uint8]
 |channel
+|
 |-
 
 |4
 |[char array]
-|Null terminated string 
-|-
-
+|message 
+|Null terminated string
 |}
