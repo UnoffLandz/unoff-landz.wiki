@@ -35,7 +35,7 @@
 |Null terminated string
 |}
 
-<code>void raw_text_packet(int chan_type, char *text, unsigned char *packet, int *packet_length){
+<p>void raw_text_packet(int chan_type, char *text, unsigned char *packet, int *packet_length){
 
     int i=0,j=0;
     int data_length=0;
@@ -57,4 +57,4 @@
     // now we know our data length we can will in the proper values for our lsb/msb
     packet[1]=data_length % 256;
     packet[2]=data_length / 256;
-}</code>
+}</p>
