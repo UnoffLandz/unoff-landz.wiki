@@ -34,8 +34,8 @@
 |message 
 |Null terminated string
 |}
-
-<p>void raw_text_packet(int chan_type, char *text, unsigned char *packet, int *packet_length){
+<br>
+void raw_text_packet(int chan_type, char *text, unsigned char *packet, int *packet_length){
 
     int i=0,j=0;
     int data_length=0;
