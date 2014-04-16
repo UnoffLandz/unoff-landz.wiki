@@ -10,4 +10,31 @@
 ! scope="col"| Purpose
 ! scope="col"| Description
 |-
+
+|0
+|[Uint8]
+|Protocol
+|'28'
+|-
+
+|1
+|[Uint16]
+|data length
+|packet length-2
+|-
+
+|2
+|[Uint8]
+|bag count
+|number of bags in the preceding array
+|-
+
+|
+|[array]
+|bag details
+|[Uint16] bag x axis on map<br>
+[Uint16] bag y axis on map<br>
+[Uint8] bag index in bag list (minimum=0, maximum=200)
+|-
+
 |}
