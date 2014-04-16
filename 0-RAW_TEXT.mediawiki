@@ -26,7 +26,7 @@
 |3
 |[Uint8]
 |channel
-|0=local chat <br> 1=private message <br> 2=guild chat <br> 3=server chat <br> 4=mod chat <br> 5=public chan 1 <br> 6=public chan 2 <br> 7=public chan 3 8=mod private message
+|0=local chat <br> 1=private message <br> 2=guild chat <br> 3=server chat <br> 4=mod chat <br> 5=public chan 1 <br> 6=public chan 2 <br> 7=public chan 3 <br> 8=mod private message
 |-
 
 |4
