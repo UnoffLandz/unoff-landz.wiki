@@ -106,12 +106,38 @@
 |-
 | Bags
 | use GET_BAGS_LIST protocol to send existing bags to client when char logs on
-| <b>current</b>
+| done 19/4
 
 |-
 | Bags
 | code hooks to allow different bag poofs for each race
-| <b>feature consideration</b>
+| dropped 19/4 and replaced by concept where bag poof is determined by bag strength
+
+|-
+|Additional
+|different bag types
+|done 19/4
+
+|-
+|Additional
+|use horse whistles as bag token
+|done 20/4
+
+|-
+|Additional
+|anti bag spam control for bag creation
+|<b>added 20/4</b>
+
+|-
+|Additional
+|pick up event needs to reflect bag strength
+|<b>added 20/4</b>
+
+|-
+|Additional
+|change bag poof time depending on bag strength
+|<b> added 20/4<b>
+
 
 |-
 | Bags
