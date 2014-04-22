@@ -126,7 +126,7 @@
 |-
 |Additional
 |add column for bag token to item data file and database table
-|<b>added 22/4</b>
+|done 22/4
 
 |-
 |Additional
@@ -136,7 +136,7 @@
 |-
 |Additional
 |anti bag spam control for bag creation
-|<b>added 20/4</b>
+|done 22/4
 
 |-
 |Additional
@@ -147,7 +147,6 @@
 |Additional
 |change bag poof time depending on bag strength
 |<b> added 20/4</b>
-
 
 |-
 | Bags
