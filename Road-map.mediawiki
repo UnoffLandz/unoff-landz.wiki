@@ -146,7 +146,7 @@
 |-
 |Additional
 |change bag poof time depending on bag strength
-|<b> added 20/4</b>
+|done 22/4
 
 |-
 | Bags
