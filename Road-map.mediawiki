@@ -120,6 +120,16 @@
 
 |-
 |Additional
+|add database bag type table
+|done 22/4
+
+|-
+|Additional
+|add column for bag token to item data file and database table
+|<b>added 22/4</b>
+
+|-
+|Additional
 |use horse whistles as bag token
 |done 20/4
 
