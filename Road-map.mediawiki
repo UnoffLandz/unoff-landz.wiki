@@ -159,6 +159,16 @@
 | <b>feature consideration</b>
 
 |-
+|additional
+|implement skeleton capabilities as part of bag type
+|<b>added 24/4</b>
+
+|-
+|additional
+|implement unlock (key) capabilities as part of bag type
+|<b>added 24/4</b>
+
+|-
 |Bags
 |save bag data in database so as data can be maintained if server fails and to enable sql of items
 |<b>feature consideration</b>
