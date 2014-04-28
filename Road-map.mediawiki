@@ -141,7 +141,7 @@
 |-
 |Additional
 |pick up event needs to reflect bag strength
-|<b>added 20/4</b>
+|done 26/4
 
 |-
 |Additional
@@ -193,6 +193,11 @@
 | levels
 | implement pick points on levelling
 | phase 2
+
+|-
+|bug
+|harvest exp goes backwards
+|added 26/4
 
 |-
 |colspan="3" | NPC's
@@ -252,6 +257,16 @@
 |health
 |implement char health
 |phase 5
+
+|-
+|additional
+|on char creation, char health is set to maximum
+|added 26/4
+
+|-
+|additional
+|add initial max health and max health multiplier to race table
+|added 26/4
 
 |-
 |health
@@ -325,6 +340,11 @@
 |time
 |implement seasonal harving effect
 |phase 6
+
+|-
+|additional
+|special days, ie sun tzu
+|added 26/4
 
 |-
 |Additional
@@ -455,6 +475,19 @@
 |feature consideration
 
 |-
+|colspan="3" | TIMERS
+
+|-
+|timers
+|replace heartbeat round robin with ev timer
+|phase 15
+
+|-
+|timers
+|replace movement round robin with ev timer
+|phase 15
+
+|-
 |colspan="3" | SUNDRY SHITZ
 
 |-
@@ -504,9 +537,23 @@
 
 |-
 |SS
-|change dynamic struct arrays to static struct arrays
-|phase x
+|change dynamic struct arrays for clients to static struct arrays
+|done 26/4
 
+|-
+|SS
+|change dynamic struct arrays for maps to static struct arrays
+|added 26/4
+
+|-
+|SS
+|change dynamic struct arrays for guilds to static struct arrays
+|added 26/4
+
+|-
+|SS
+|change dynamic struct arrays for channels to static struct arrays
+|added 26/4
 |-
 |SS
 |client struct array should not use the sock as the array element as the server may create socks above the max_client value.
