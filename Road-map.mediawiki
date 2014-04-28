@@ -171,7 +171,13 @@
 |-
 |Bags
 |save bag data in database so as data can be maintained if server fails and to enable sql of items
-|<b>feature consideration</b>
+|dropped 26/4
+
+|-
+|Bug
+|stutter on sit/stand
+|<b>added 26/4</b>
+
 |}
 
 
