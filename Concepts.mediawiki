@@ -473,3 +473,20 @@ idea - magic
       factors including the particular char build; place; time of day and season. The objective is to make 
       magic so insanely powerful that ppl will want to master it but, so insanely complex that it will take 
       a significant amount of real world intelligence and knowledge will do so.
+
+idea : death
+
+That idea really got me thinking about how the 'death' aspect of gameplay could be improved over the standard EL/OL model. I like the imagery of chars having to pay the ferryman to cross the styx. I guess i'd extend that so as the ferryman makes a charge based on a random amount of whatever a char has left in their inventory or, makes the char undertake a special quest. The nature of the quests will be random but, would be similar to the kind of thing Daritha/Haidir give out in EL/OL, eg :
+
+The ferryman demands that you travel to IP and kill 30 bunnies before midnight on the 1st Aluwen and then sacrifice their dead carcasses at the church of 'St Burn the Afflicted'. If you fail in this holy task, you will lose 10,000 att exp.
+
+The ferryman demands that you make 100 dung pies and donate them to Ms Maxine's College for tolerance and diplomacy. If you fail in this holy task, your manu level will reduce by 2.
+
+The ferryman has been bribed by Scarr to make you harv 1000 blue star flower in Killeran Field without wearing as much as a smile. Until you complete this holy task, you are cursed to blather in public chans liek an arse.
+
+The ferryman has been abducted by St_Arc who, has decided to make an example of your profligate arseholiness. You are consigned to harv 1000 dung from a toilet of your choice. Until you complete this sacred task, your name is changed to 'Burn'
+
+The ferryman has received a letter from his nephew Soulove warning him that a closit transvestite is about to seek passage over the Styx. Therefore, until you donate 1000gc to teh 'Ferryman's Relief Fund', you are consigned to walk this land in a skirt!
+
+Plenty more where that came from but you get the general idea. Essentially, crossing the river requires players to undertake a quest within a given timescale or, suffer a penance. I also had in mind that, the server generates a char league table based on death count and total exp as a measure of player ability.
+
