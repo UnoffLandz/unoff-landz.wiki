@@ -176,7 +176,7 @@
 |-
 |Bug
 |stutter on sit/stand
-|<b>added 26/4</b>
+|done 7/5
 
 |}
 
