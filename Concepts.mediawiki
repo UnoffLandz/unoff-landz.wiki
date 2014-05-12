@@ -490,3 +490,10 @@ The ferryman has received a letter from his nephew Soulove warning him that a cl
 
 Plenty more where that came from but you get the general idea. Essentially, crossing the river requires players to undertake a quest within a given timescale or, suffer a penance. I also had in mind that, the server generates a char league table based on death count and total exp as a measure of player ability.
 
+As one particular aspect of game-play is designed and refined, so it seems to give rise to concepts and ideas for others. Hence, based on the idea of the system generated bread drops in EL/OL Isla Prima, it occurred to me that a more challenging alternative might be to have invisible bag drops (albeit containing something a little more exciting than bread).
+
+These could then be located using magic spells which indicate the bag's location in the form of text string describing the surrounding ground tiles, ie 'Grass Grass Grass Rock Grass Water Water Water'. The invisible bags would also spawn for random periods after which they would poof and be replaced by another bag elsewhere, hence, hunting bags would be more dependent on having a good knowledge of the map and less on brute force.
+
+Associated magic spells might tell you the number of invisible bags currently in a map at that point in time or, whether one of the bags contains something valuable. Oh yup, it might also tell you if there's a booby trapped bag amongst them. As an alternative, it might also be possible to buy the same info from NPC's, either for GC or other stuff.
+
+I guess the bag hunting could be classed either as a mini-game or, as an alternative to mixing, pk and pve. I certainly hope its a bit more challenging and fun than EL's dumbass pear sniffing (sorry about that Burn). Hopefully its going to be the first actual playable component in UL
