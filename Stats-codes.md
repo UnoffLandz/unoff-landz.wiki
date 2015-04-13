@@ -1,3 +1,4 @@
+```cpp
 #define PHY_CUR 0
 #define PHY_BASE 1
 #define COO_CUR 2
@@ -87,3 +88,4 @@
 #define TAIL_S_BASE 86
 #define ACTION_POINTS_CUR 87
 #define ACTION_POINTS_BASE 88
+```
