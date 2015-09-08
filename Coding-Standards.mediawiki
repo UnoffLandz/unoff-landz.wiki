@@ -1,13 +1,14 @@
-<br />
 ==function declarations==
 function declarations should be separated with a space following each element, ie
-<source lang="csharp">
+<source lang="c">
 void func(int element1, int element2, int element3)
 </source>
 <br />
 ==curly braces==
 the opening brace should commence on the same line as the opening code statement, ie  
+<source lang="c">
 while(i=0){ 
  
 //do something  
 }             
+</source>
