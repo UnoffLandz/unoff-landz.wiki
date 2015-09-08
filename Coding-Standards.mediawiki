@@ -3,7 +3,7 @@
 |-
 |function declarations should be separated with a space following each element, ie:
 |<source lang="c">
-void func(int element1, int element2, int element3)
+void func(int element1, int element2, int element3);
 </source>
 |-
 
