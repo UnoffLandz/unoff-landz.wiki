@@ -15,8 +15,8 @@ while(i=0){
 </source>
 |-
 
-|colspan="2" |====opening whitespace in loops====
-|-a blank line should be left following the opening brace in a loop, ie:
+|colspan="2" |====whitespace following an opening brace====
+|-a blank line should be left following an opening brace, ie:
 |
 |<source lang="c">
 for(x=0; x<10; x++){ 
