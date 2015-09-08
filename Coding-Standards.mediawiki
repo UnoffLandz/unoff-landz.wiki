@@ -1,15 +1,15 @@
-==function declarations==
+====function declarations====
 function declarations should be separated with a space following each element, ie:
 <source lang="c">
 void func(int element1, int element2, int element3)
 </source>
 
-==braces==
+====braces====
 the opening brace should commence on the same line as the opening code statement, ie:  
 <source lang="c">
 while(i=0){ 
 
-==white space in loops== 
+====white space in loops==== 
 a blank line should be left following the opening brace, ie:
 <source lang="c">
 for(x=0; x<10; x++){ 
