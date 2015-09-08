@@ -8,11 +8,7 @@
 > ### curly braces
 
 > the opening brace should commence on the same line as the opening code statement, ie
-
 > ``while(i=0){`
-
 > `
-
 > `   //do something`
-
 >{``
