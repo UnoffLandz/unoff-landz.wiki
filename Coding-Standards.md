@@ -1,4 +1,4 @@
-**function declarations **
+### function declarations
 
 function declarations should be separated with a space following each element, ie
  
